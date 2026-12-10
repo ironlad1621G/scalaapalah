@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HarvestFlow</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body class="bg-body-tertiary">
+
+<nav class="navbar navbar-dark bg-success mb-3">
+  <div class="container">
+    <span class="navbar-brand fw-semibold">HarvestFlow</span>
+    <span class="navbar-text small">Distribusi, Kualitas &amp; Estimasi Pengiriman Hasil Panen</span>
+    <button id="btn-reset" class="btn btn-sm btn-outline-light">Reset data contoh</button>
+  </div>
+</nav>
+
+<main class="container pb-5">
+  <ul class="nav nav-pills mb-3 gap-1" role="tablist">
+    <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#hal-panen">1. Panen <span id="jumlah-panen" class="badge text-bg-light"></span></button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#hal-grading">2. Grading</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#hal-stok">3. Stok &amp; Pesanan</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#hal-estimasi">4. Estimasi</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#hal-laporan">5. Laporan</button></li>
+  </ul>
+
+  <div class="tab-content">
+
+    <!-- ===== 1. MODUL PANEN ===== -->
+    <section class="tab-pane fade show active" id="hal-panen">
+      <div class="row g-3">
+        <div class="col-lg-4">
+          <div class="card mb-3">
+            <div class="card-header fw-semibold">Input catatan panen</div>
+            <div class="card-body">
+              <form id="form-panen" autocomplete="off">
+                <label class="form-label" for="input-kode">Kode panen</label>
+                <input id="input-kode" class="form-control mb-1" placeholder="PDI-2026-008">
+                <div class="form-text mb-2">Format: kode komoditas (PDI/JGG/CBE) - tahun panen - catatan ke</div>
+                <label class="form-label" for="input-berat">Berat (kg)</label>
+                <input id="input-berat" class="form-control mb-3" type="number" min="1" placeholder="750">
+                <button class="btn btn-success w-100" type="submit">Tambah panen</button>
+              </form>
+              <div id="pesan-panen" class="mt-2"></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-header fw-semibold">Proses identifikasi kode (composition)</div>
+            <div class="card-body p-0" id="proses-komposisi"></div>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="card">
+            <div class="card-header fw-semibold">Data panen</div>
+            <div class="card-body" id="tabel-panen"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. MODUL GRADING ===== -->
+    <section class="tab-pane fade" id="hal-grading">
+      <div class="row g-3">
+        <div class="col-lg-3">
+          <div class="card mb-3">
+            <div class="card-header fw-semibold">Skema harga</div>
+            <div class="card-body">
+              <select id="select-skema" class="form-select"></select>
+              <div class="form-text">Grade A: &ge; 800 kg (+10%), B: &ge; 400 kg, C: &lt; 400 kg (-10%)</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-header fw-semibold">Jumlah per grade</div>
+            <div class="card-body" id="ringkasan-grade"></div>
+          </div>
+        </div>
+        <div class="col-lg-9">
+          <div class="card">
+            <div class="card-header fw-semibold">Hasil grading per batch</div>
+            <div class="card-body" id="tabel-grading"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. MODUL STOK & PESANAN ===== -->
+    <section class="tab-pane fade" id="hal-stok">
+      <div class="row g-3">
+        <div class="col-lg-4">
+          <div class="card mb-3">
+            <div class="card-header fw-semibold">Stok layak jual (sebelum pesanan)</div>
+            <div class="card-body" id="tabel-stok"></div>
+          </div>
+          <div class="card">
+            <div class="card-header fw-semibold">Buat pesanan</div>
+            <div class="card-body">
+              <form id="form-pesanan" autocomplete="off">
+                <label class="form-label" for="input-pembeli">Pembeli</label>
+                <input id="input-pembeli" class="form-control mb-2" placeholder="Nama pembeli">
+                <label class="form-label" for="input-komoditas">Komoditas</label>
+                <select id="input-komoditas" class="form-select mb-2"></select>
+                <label class="form-label" for="input-jumlah">Jumlah (kg)</label>
+                <input id="input-jumlah" class="form-control mb-3" type="number" min="1" placeholder="500">
+                <button class="btn btn-success w-100" type="submit">Buat pesanan</button>
+              </form>
+              <div id="pesan-pesanan" class="mt-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="card mb-3">
+            <div class="card-header fw-semibold">Pesanan &amp; alokasi FIFO</div>
+            <div class="card-body" id="tabel-pesanan"></div>
+          </div>
+          <div class="card">
+            <div class="card-header fw-semibold">Sisa stok setelah alokasi</div>
+            <div class="card-body" id="tabel-sisa"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. MODUL ESTIMASI ===== -->
+    <section class="tab-pane fade" id="hal-estimasi">
+      <div class="row g-3">
+        <div class="col-lg-3">
+          <div class="card">
+            <div class="card-header fw-semibold">Pengaturan angkutan</div>
+            <div class="card-body">
+              <form id="form-estimasi" autocomplete="off">
+                <label class="form-label" for="input-kapasitas">Kapasitas truk (kg)</label>
+                <input id="input-kapasitas" class="form-control mb-1" type="number" min="1">
+                <div class="form-text mb-2">Kosongkan untuk default 500 kg</div>
+                <label class="form-label" for="input-biaya">Biaya per trip (Rp)</label>
+                <input id="input-biaya" class="form-control mb-3" type="number" min="0">
+                <button class="btn btn-success w-100" type="submit">Hitung ulang</button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-9">
+          <div class="card">
+            <div class="card-header fw-semibold">Estimasi pengiriman per pesanan</div>
+            <div class="card-body" id="tabel-estimasi"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. MODUL LAPORAN ===== -->
+    <section class="tab-pane fade" id="hal-laporan">
+      <p class="small text-muted" id="info-pengaturan"></p>
+      <div id="ringkasan" class="mb-3"></div>
+      <div class="card">
+        <div class="card-header fw-semibold">Keuntungan per pesanan</div>
+        <div class="card-body" id="tabel-laporan"></div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Hasil kompilasi Scala.js: jalankan `sbt fastLinkJS` dulu -->
+<script src="target/scala-3.3.7/harvestflow-fastopt/main.js"></script>
+</body>
+</html>

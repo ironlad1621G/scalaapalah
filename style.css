@@ -1,0 +1,5 @@
+/* Penyesuaian kecil di atas Bootstrap */
+.nav-pills .nav-link { color: #198754; }
+.nav-pills .nav-link.active { background-color: #198754; color: #fff; }
+.card-header { background-color: #f1f8f4; }
+td code { color: #6c757d; }
