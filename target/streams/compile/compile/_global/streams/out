@@ -1,0 +1,7 @@
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E006] Not Found Error: /home/ironlad/TUGAS/harvestflow/src/main/scala/harvestflow/ui/panenView.scala:22:6 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m22 |[0m      sembilanTahap.zipWithIndex.map { [33mcase[0m (nama, i) =>[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m      ^^^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m      Not found: sembilanTahap[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0mone error found[0m

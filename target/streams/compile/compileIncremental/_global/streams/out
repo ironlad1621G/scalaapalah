@@ -1,133 +1,40 @@
 [0m[[0m[0mdebug[0m] [0m[0m[zinc] IncrementalCompile -----------[0m
 [0m[[0m[0mdebug[0m] [0m[0mIncrementalCompile.incrementalCompile[0m
-[0m[[0m[0mdebug[0m] [0m[0mprevious = Stamps for: 75 products, 34 sources, 4 libraries[0m
+[0m[[0m[0mdebug[0m] [0m[0mprevious = Stamps for: 69 products, 31 sources, 4 libraries[0m
 [0m[[0m[0mdebug[0m] [0m[0mcurrent source = Set(${BASE}/src/main/scala/harvestflow/logic/format/formatRupiah.scala, ${BASE}/src/main/scala/harvestflow/model/appState.scala, ${BASE}/src/main/scala/harvestflow/logic/panen/identifikasiKomoditas.scala, ${BASE}/src/main/scala/harvestflow/logic/panen/namaKomoditas.scala, ${BASE}/src/main/scala/harvestflow/logic/grading/buatLaporan.scala, ${BASE}/src/main/scala/harvestflow/logic/stok/alokasikanStok.scala, ${BASE}/src/main/scala/harvestflow/model/rencanaPengiriman.scala, ${BASE}/src/main/scala/harvestflow/logic/panen/ambilKodeKomoditas.scala, ${BASE}/src/main/scala/harvestflow/model/panen.scala, ${BASE}/src/main/scala/harvestflow/logic/grading/bonusGrade.scala, ${BASE}/src/main/scala/harvestflow/model/hargaPerKg.scala, ${BASE}/src/main/scala/harvestflow/model/pesanan.scala, ${BASE}/src/main/scala/harvestflow/logic/pengiriman/hitungLaporan.scala, ${BASE}/src/main/scala/harvestflow/ui/panenView.scala, ${BASE}/src/main/scala/harvestflow/model/alokasi.scala, ${BASE}/src/main/scala/harvestflow/logic/pengiriman/jejakSisa.scala, ${BASE}/src/main/scala/harvestflow/model/laporanPanen.scala, ${BASE}/src/main/scala/harvestflow/model/laporanPesanan.scala, ${BASE}/src/main/scala/harvestflow/logic/pengiriman/hitungBiaya.scala, ${BASE}/src/main/scala/harvestflow/ui/dom.scala, ${BASE}/src/main/scala/harvestflow/logic/stok/validasiPesanan.scala, ${BASE}/src/main/scala/harvestflow/logic/panen/bersihkanKode.scala, ${BASE}/src/main/scala/harvestflow/logic/pengiriman/totalBerat.scala, ${BASE}/src/main/scala/harvestflow/Main.scala, ${BASE}/src/main/scala/harvestflow/logic/pengiriman/hitungPengiriman.scala, ${BASE}/src/main/scala/harvestflow/ui/stokView.scala, ${BASE}/src/main/scala/harvestflow/storage/memory.scala, ${BASE}/src/main/scala/harvestflow/ui/laporanView.scala, ${BASE}/src/main/scala/harvestflow/logic/grading/tentukanGrade.scala, ${BASE}/src/main/scala/harvestflow/logic/grading/hitungNilai.scala, ${BASE}/src/main/scala/harvestflow/logic/panen/buatPanen.scala)[0m
-[0m[[0m[0mdebug[0m] [0m[0m> initialChanges = InitialChanges(Changes(added = Set(), removed = Set(${BASE}/src/main/scala/harvestflow/ui/loginView.scala, ${BASE}/src/main/scala/harvestflow/logic/auth/masuk.scala, ${BASE}/src/main/scala/harvestflow/model/akun.scala), changed = Set(${BASE}/src/main/scala/harvestflow/model/appState.scala, ${BASE}/src/main/scala/harvestflow/storage/memory.scala, ${BASE}/src/main/scala/harvestflow/Main.scala), unmodified = ...),Set(),Set(),API Changes: Set())[0m
+[0m[[0m[0mdebug[0m] [0m[0m> initialChanges = InitialChanges(Changes(added = Set(), removed = Set(), changed = Set(${BASE}/src/main/scala/harvestflow/ui/panenView.scala), unmodified = ...),Set(),Set(),API Changes: Set())[0m
 [0m[[0m[0mdebug[0m] [0m[0m[0m
 [0m[[0m[0mdebug[0m] [0m[0mInitial source changes:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	removed: Set(${BASE}/src/main/scala/harvestflow/ui/loginView.scala, ${BASE}/src/main/scala/harvestflow/logic/auth/masuk.scala, ${BASE}/src/main/scala/harvestflow/model/akun.scala)[0m
+[0m[[0m[0mdebug[0m] [0m[0m	removed: Set()[0m
 [0m[[0m[0mdebug[0m] [0m[0m	added: Set()[0m
-[0m[[0m[0mdebug[0m] [0m[0m	modified: Set(${BASE}/src/main/scala/harvestflow/model/appState.scala, ${BASE}/src/main/scala/harvestflow/storage/memory.scala, ${BASE}/src/main/scala/harvestflow/Main.scala)[0m
+[0m[[0m[0mdebug[0m] [0m[0m	modified: Set(${BASE}/src/main/scala/harvestflow/ui/panenView.scala)[0m
 [0m[[0m[0mdebug[0m] [0m[0mInvalidated products: Set()[0m
 [0m[[0m[0mdebug[0m] [0m[0mExternal API changes: API Changes: Set()[0m
 [0m[[0m[0mdebug[0m] [0m[0mModified binary dependencies: Set()[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial directly invalidated classes: Set(harvestflow.model.Akun, harvestflow.logic.auth.masuk$package, harvestflow.Main, harvestflow.ui.LoginView, harvestflow.storage.memory$package, harvestflow.model.HasilProses, harvestflow.model.AppState)[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial directly invalidated classes: Set(harvestflow.ui.PanenView)[0m
 [0m[[0m[0mdebug[0m] [0m[0mSources indirectly invalidated by:[0m
 [0m[[0m[0mdebug[0m] [0m[0m	product: Set()[0m
 [0m[[0m[0mdebug[0m] [0m[0m	binary dep: Set()[0m
 [0m[[0m[0mdebug[0m] [0m[0m	external source: Set()[0m
-[0m[[0m[0mdebug[0m] [0m[0mAll initially invalidated classes: Set(harvestflow.model.Akun, harvestflow.logic.auth.masuk$package, harvestflow.Main, harvestflow.ui.LoginView, harvestflow.storage.memory$package, harvestflow.model.HasilProses, harvestflow.model.AppState)[0m
-[0m[[0m[0mdebug[0m] [0m[0mAll initially invalidated sources:Set(${BASE}/src/main/scala/harvestflow/model/appState.scala, ${BASE}/src/main/scala/harvestflow/storage/memory.scala, ${BASE}/src/main/scala/harvestflow/Main.scala)[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.model.Akun, harvestflow.logic.auth.masuk$package, harvestflow.Main, harvestflow.ui.LoginView, harvestflow.storage.memory$package, harvestflow.model.HasilProses, harvestflow.model.AppState[0m
+[0m[[0m[0mdebug[0m] [0m[0mAll initially invalidated classes: Set(harvestflow.ui.PanenView)[0m
+[0m[[0m[0mdebug[0m] [0m[0mAll initially invalidated sources:Set(${BASE}/src/main/scala/harvestflow/ui/panenView.scala)[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.ui.PanenView[0m
 [0m[[0m[0mdebug[0m] [0m[0mcompilation cycle 1[0m
-[0m[[0m[0minfo[0m] [0m[0mcompiling 3 Scala sources to C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\target\scala-3.3.7\classes ...[0m
-[0m[[0m[0mdebug[0m] [0m[0mReturning already retrieved and compiled bridge: C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-sbt-bridge\3.3.7\scala3-sbt-bridge-3.3.7.jar.[0m
-[0m[[0m[0mdebug[0m] [0m[0m[zinc] Running cached compiler 4f21924a for Scala Compiler version 3.3.7[0m
+[0m[[0m[0minfo[0m] [0m[0mcompiling 1 Scala source to /home/ironlad/TUGAS/harvestflow/target/scala-3.3.7/classes ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mReturning already retrieved and compiled bridge: /home/ironlad/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.3.7/scala3-sbt-bridge-3.3.7.jar.[0m
+[0m[[0m[0mdebug[0m] [0m[0m[zinc] Running cached compiler 409a65b2 for Scala Compiler version 3.3.7[0m
 [0m[[0m[0mdebug[0m] [0m[0m[zinc] The Scala compiler is invoked with:[0m
 [0m[[0m[0mdebug[0m] [0m[0m	-scalajs[0m
 [0m[[0m[0mdebug[0m] [0m[0m	-classpath[0m
-[0m[[0m[0mdebug[0m] [0m[0m	C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\target\scala-3.3.7\classes;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-library_sjs1_3\3.3.7\scala3-library_sjs1_3-3.3.7.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-library_2.13\1.23.0\scalajs-library_2.13-1.23.0.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-dom_sjs1_3\2.8.1\scalajs-dom_sjs1_3-2.8.1.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala-library\2.13.18\scala-library-2.13.18.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-javalib\1.23.0\scalajs-javalib-1.23.0.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-scalalib_2.13\2.13.18%2B1.23.0\scalajs-scalalib_2.13-2.13.18%2B1.23.0.jar[0m
-[0m[[0m[0mdebug[0m] [0m[0mScala compilation took 6.0251731 s[0m
-[0m[[0m[0mdebug[0m] [0m[0mdone compiling[0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidating (transitively) by inheritance from harvestflow.logic.auth.masuk$package...[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.logic.auth.masuk$package[0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidated by transitive inheritance dependency: Set(harvestflow.logic.auth.masuk$package)[0m
-[0m[[0m[0mdebug[0m] [0m[0mChange NamesChange(harvestflow.logic.auth.masuk$package,ModifiedNames(changes = UsedName(harvestflow;logic;auth;masuk$package$;init;,[Default]), UsedName(isInstanceOf,[Default]), UsedName(java;lang;Object;init;,[Default]), UsedName($asInstanceOf,[Default]), UsedName(asInstanceOf,[Default]), UsedName(notifyAll,[Default]), UsedName(##,[Default]), UsedName(equals,[Default]), UsedName(finalize,[Default]), UsedName(notify,[Default]), UsedName(hashCode,[Default]), UsedName(eq,[Default]), UsedName($isInstanceOf,[Default]), UsedName(getClass,[Default]), UsedName(ne,[Default]), UsedName(masuk,[Default]), UsedName(clone,[Default]), UsedName(toString,[Default]), UsedName(masuk$package,[Default]), UsedName(==,[Default]), UsedName(wait,[Default]), UsedName(synchronized,[Default]), UsedName(!=,[Default]))) invalidates 1 classes due to The harvestflow.logic.auth.masuk$package has the following regular definitions changed:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	UsedName(harvestflow;logic;auth;masuk$package$;init;,[Default]), UsedName(isInstanceOf,[Default]), UsedName(java;lang;Object;init;,[Default]), UsedName($asInstanceOf,[Default]), UsedName(asInstanceOf,[Default]), UsedName(notifyAll,[Default]), UsedName(##,[Default]), UsedName(equals,[Default]), UsedName(finalize,[Default]), UsedName(notify,[Default]), UsedName(hashCode,[Default]), UsedName(eq,[Default]), UsedName($isInstanceOf,[Default]), UsedName(getClass,[Default]), UsedName(ne,[Default]), UsedName(masuk,[Default]), UsedName(clone,[Default]), UsedName(toString,[Default]), UsedName(masuk$package,[Default]), UsedName(==,[Default]), UsedName(wait,[Default]), UsedName(synchronized,[Default]), UsedName(!=,[Default]).[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > by transitive inheritance: Set(harvestflow.logic.auth.masuk$package)[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m        [0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidating (transitively) by inheritance from harvestflow.storage.memory$package...[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.storage.memory$package[0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidated by transitive inheritance dependency: Set(harvestflow.storage.memory$package)[0m
-[0m[[0m[0mdebug[0m] [0m[0mNone of the modified names appears in source file of harvestflow.Main. This dependency is not being considered for invalidation.[0m
-[0m[[0m[0mdebug[0m] [0m[0mNone of the modified names appears in source file of harvestflow.logic.pengiriman.hitungBiaya$package. This dependency is not being considered for invalidation.[0m
-[0m[[0m[0mdebug[0m] [0m[0mNone of the modified names appears in source file of harvestflow.ui.PanenView. This dependency is not being considered for invalidation.[0m
-[0m[[0m[0mdebug[0m] [0m[0mChange NamesChange(harvestflow.storage.memory$package,ModifiedNames(changes = UsedName(daftarAkun,[Default]))) invalidates 1 classes due to The harvestflow.storage.memory$package has the following regular definitions changed:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	UsedName(daftarAkun,[Default]).[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > by transitive inheritance: Set(harvestflow.storage.memory$package)[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m        [0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidating (transitively) by inheritance from harvestflow.model.Akun...[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.model.Akun[0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidated by transitive inheritance dependency: Set(harvestflow.model.Akun)[0m
-[0m[[0m[0mdebug[0m] [0m[0mChange NamesChange(harvestflow.model.Akun,ModifiedNames(changes = UsedName(harvestflow;model;Akun;init;,[Default]), UsedName(java;io;Serializable;init;,[Default]), UsedName(password,[Default]), UsedName(canEqual,[Default]), UsedName(isInstanceOf,[Default]), UsedName(java;lang;Object;init;,[Default]), UsedName(MirroredMonoType,[Default]), UsedName($asInstanceOf,[Default]), UsedName(fromProduct,[Default]), UsedName(apply,[Default]), UsedName(asInstanceOf,[Default]), UsedName(notifyAll,[Default]), UsedName(##,[Default]), UsedName(equals,[Default]), UsedName(finalize,[Default]), UsedName(MirroredElemLabels,[Default]), UsedName(_2,[Default]), UsedName(copy$default$1,[Default]), UsedName(scala;deriving;Mirror$;Product;init;,[Default]), UsedName(unapply,[Default]), UsedName(copy$default$3,[Default]), UsedName(productElementName,[Default]), UsedName(productArity,[Default]), UsedName(Akun,[Default]), UsedName(notify,[Default]), UsedName(hashCode,[Default]), UsedName(harvestflow;model;Akun$;init;,[Default]), UsedName(eq,[Default]), UsedName($isInstanceOf,[Default]), UsedName(getClass,[Default]), UsedName(ne,[Default]), UsedName(copy$default$2,[Default]), UsedName(productElement,[Default]), UsedName(scala;deriving;Mirror;init;,[Default]), UsedName(productPrefix,[Default]), UsedName(username,[Default]), UsedName(copy,[Default]), UsedName(clone,[Default]), UsedName(toString,[Default]), UsedName(_3,[Default]), UsedName(nama,[Default]), UsedName(==,[Default]), UsedName(wait,[Default]), UsedName(synchronized,[Default]), UsedName(!=,[Default]), UsedName(_1,[Default]), UsedName(MirroredLabel,[Default]))) invalidates 1 classes due to The harvestflow.model.Akun has the following regular definitions changed:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	UsedName(harvestflow;model;Akun;init;,[Default]), UsedName(java;io;Serializable;init;,[Default]), UsedName(password,[Default]), UsedName(canEqual,[Default]), UsedName(isInstanceOf,[Default]), UsedName(java;lang;Object;init;,[Default]), UsedName(MirroredMonoType,[Default]), UsedName($asInstanceOf,[Default]), UsedName(fromProduct,[Default]), UsedName(apply,[Default]), UsedName(asInstanceOf,[Default]), UsedName(notifyAll,[Default]), UsedName(##,[Default]), UsedName(equals,[Default]), UsedName(finalize,[Default]), UsedName(MirroredElemLabels,[Default]), UsedName(_2,[Default]), UsedName(copy$default$1,[Default]), UsedName(scala;deriving;Mirror$;Product;init;,[Default]), UsedName(unapply,[Default]), UsedName(copy$default$3,[Default]), UsedName(productElementName,[Default]), UsedName(productArity,[Default]), UsedName(Akun,[Default]), UsedName(notify,[Default]), UsedName(hashCode,[Default]), UsedName(harvestflow;model;Akun$;init;,[Default]), UsedName(eq,[Default]), UsedName($isInstanceOf,[Default]), UsedName(getClass,[Default]), UsedName(ne,[Default]), UsedName(copy$default$2,[Default]), UsedName(productElement,[Default]), UsedName(scala;deriving;Mirror;init;,[Default]), UsedName(productPrefix,[Default]), UsedName(username,[Default]), UsedName(copy,[Default]), UsedName(clone,[Default]), UsedName(toString,[Default]), UsedName(_3,[Default]), UsedName(nama,[Default]), UsedName(==,[Default]), UsedName(wait,[Default]), UsedName(synchronized,[Default]), UsedName(!=,[Default]), UsedName(_1,[Default]), UsedName(MirroredLabel,[Default]).[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > by transitive inheritance: Set(harvestflow.model.Akun)[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m        [0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidating (transitively) by inheritance from harvestflow.model.AppState...[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.model.AppState[0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidated by transitive inheritance dependency: Set(harvestflow.model.AppState)[0m
-[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of harvestflow.logic.pengiriman.hitungLaporan$package: [UsedName(apply,[Default]), UsedName(_2,[Default]), UsedName(_1,[Default])][0m
-[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of harvestflow.Main: [UsedName(apply,[Default])][0m
-[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of harvestflow.storage.memory$package: [UsedName(apply,[Default])][0m
-[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of harvestflow.ui.StokView: [UsedName(apply,[Default]), UsedName(_1,[Default])][0m
-[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of harvestflow.ui.PanenView: [UsedName(apply,[Default]), UsedName(_1,[Default])][0m
-[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of harvestflow.ui.Dom: [UsedName(apply,[Default])][0m
-[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of harvestflow.ui.LaporanView: [UsedName(apply,[Default])][0m
-[0m[[0m[0mdebug[0m] [0m[0mChange NamesChange(harvestflow.model.AppState,ModifiedNames(changes = UsedName(copy$default$8,[Default]), UsedName(harvestflow;model;AppState;init;,[Default]), UsedName(copy$default$6,[Default]), UsedName(apply,[Default]), UsedName(_8,[Default]), UsedName(_2,[Default]), UsedName(copy$default$1,[Default]), UsedName(copy$default$3,[Default]), UsedName(copy$default$4,[Default]), UsedName(_4,[Default]), UsedName(login,[Default]), UsedName(_7,[Default]), UsedName(_6,[Default]), UsedName(copy$default$2,[Default]), UsedName(copy$default$7,[Default]), UsedName(keluar,[Default]), UsedName(copy,[Default]), UsedName(_3,[Default]), UsedName(pengguna,[Default]), UsedName(_1,[Default]))) invalidates 8 classes due to The harvestflow.model.AppState has the following regular definitions changed:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	UsedName(copy$default$8,[Default]), UsedName(harvestflow;model;AppState;init;,[Default]), UsedName(copy$default$6,[Default]), UsedName(apply,[Default]), UsedName(_8,[Default]), UsedName(_2,[Default]), UsedName(copy$default$1,[Default]), UsedName(copy$default$3,[Default]), UsedName(copy$default$4,[Default]), UsedName(_4,[Default]), UsedName(login,[Default]), UsedName(_7,[Default]), UsedName(_6,[Default]), UsedName(copy$default$2,[Default]), UsedName(copy$default$7,[Default]), UsedName(keluar,[Default]), UsedName(copy,[Default]), UsedName(_3,[Default]), UsedName(pengguna,[Default]), UsedName(_1,[Default]).[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > by transitive inheritance: Set(harvestflow.model.AppState)[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m  > by member reference: Set(harvestflow.logic.pengiriman.hitungLaporan$package, harvestflow.Main, harvestflow.storage.memory$package, harvestflow.ui.StokView, harvestflow.ui.PanenView, harvestflow.ui.Dom, harvestflow.ui.LaporanView)[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m        [0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidating (transitively) by inheritance from harvestflow.ui.LoginView...[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.ui.LoginView[0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidated by transitive inheritance dependency: Set(harvestflow.ui.LoginView)[0m
-[0m[[0m[0mdebug[0m] [0m[0mChange NamesChange(harvestflow.ui.LoginView,ModifiedNames(changes = UsedName(isInstanceOf,[Default]), UsedName(java;lang;Object;init;,[Default]), UsedName(LoginView,[Default]), UsedName($asInstanceOf,[Default]), UsedName(asInstanceOf,[Default]), UsedName(notifyAll,[Default]), UsedName(##,[Default]), UsedName(equals,[Default]), UsedName(finalize,[Default]), UsedName(harvestflow;ui;LoginView$;init;,[Default]), UsedName(pasang,[Default]), UsedName(notify,[Default]), UsedName(hashCode,[Default]), UsedName(eq,[Default]), UsedName($isInstanceOf,[Default]), UsedName(getClass,[Default]), UsedName(ne,[Default]), UsedName(render,[Default]), UsedName(clone,[Default]), UsedName(toString,[Default]), UsedName(==,[Default]), UsedName(wait,[Default]), UsedName(synchronized,[Default]), UsedName(!=,[Default]))) invalidates 1 classes due to The harvestflow.ui.LoginView has the following regular definitions changed:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	UsedName(isInstanceOf,[Default]), UsedName(java;lang;Object;init;,[Default]), UsedName(LoginView,[Default]), UsedName($asInstanceOf,[Default]), UsedName(asInstanceOf,[Default]), UsedName(notifyAll,[Default]), UsedName(##,[Default]), UsedName(equals,[Default]), UsedName(finalize,[Default]), UsedName(harvestflow;ui;LoginView$;init;,[Default]), UsedName(pasang,[Default]), UsedName(notify,[Default]), UsedName(hashCode,[Default]), UsedName(eq,[Default]), UsedName($isInstanceOf,[Default]), UsedName(getClass,[Default]), UsedName(ne,[Default]), UsedName(render,[Default]), UsedName(clone,[Default]), UsedName(toString,[Default]), UsedName(==,[Default]), UsedName(wait,[Default]), UsedName(synchronized,[Default]), UsedName(!=,[Default]).[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > by transitive inheritance: Set(harvestflow.ui.LoginView)[0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m  > [0m
-[0m[[0m[0mdebug[0m] [0m[0m        [0m
-[0m[[0m[0mdebug[0m] [0m[0mNew invalidations:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	harvestflow.logic.pengiriman.hitungLaporan$package[0m
-[0m[[0m[0mdebug[0m] [0m[0m	harvestflow.Main[0m
-[0m[[0m[0mdebug[0m] [0m[0m	harvestflow.ui.StokView[0m
-[0m[[0m[0mdebug[0m] [0m[0m	harvestflow.ui.PanenView[0m
-[0m[[0m[0mdebug[0m] [0m[0m	harvestflow.ui.Dom[0m
-[0m[[0m[0mdebug[0m] [0m[0m	harvestflow.ui.LaporanView[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.logic.pengiriman.hitungLaporan$package, harvestflow.Main, harvestflow.ui.StokView, harvestflow.ui.PanenView, harvestflow.ui.Dom, harvestflow.ui.LaporanView[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.Main by harvestflow.logic.pengiriman.hitungLaporan$package[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.ui.LaporanView by harvestflow.ui.Dom[0m
-[0m[[0m[0mdebug[0m] [0m[0mPreviously invalidated, but (transitively) depend on new invalidations:[0m
-[0m[[0m[0mdebug[0m] [0m[0mFinal step, transitive dependencies:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Set(harvestflow.logic.pengiriman.hitungLaporan$package, harvestflow.Main, harvestflow.ui.StokView, harvestflow.ui.PanenView, harvestflow.ui.Dom, harvestflow.ui.LaporanView)[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.model.Akun, harvestflow.logic.auth.masuk$package, harvestflow.Main, harvestflow.ui.LoginView, harvestflow.storage.memory$package, harvestflow.model.HasilProses, harvestflow.model.AppState[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.logic.pengiriman.hitungBiaya$package by harvestflow.storage.memory$package[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.logic.pengiriman.hitungLaporan$package by harvestflow.logic.pengiriman.hitungBiaya$package[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.ui.StokView by harvestflow.logic.pengiriman.hitungBiaya$package[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.ui.PanenView by harvestflow.storage.memory$package[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.ui.LaporanView by harvestflow.model.HasilProses[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.ui.Dom by harvestflow.model.AppState[0m
-[0m[[0m[0mdebug[0m] [0m[0mInvalidated macros due to upstream dependencies change: Set()[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.logic.pengiriman.hitungLaporan$package, harvestflow.Main, harvestflow.ui.StokView, harvestflow.ui.PanenView, harvestflow.ui.Dom, harvestflow.ui.LaporanView[0m
-[0m[[0m[0mdebug[0m] [0m[0mcompilation cycle 2[0m
-[0m[[0m[0minfo[0m] [0m[0mcompiling 6 Scala sources to C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\target\scala-3.3.7\classes ...[0m
-[0m[[0m[0mdebug[0m] [0m[0mReturning already retrieved and compiled bridge: C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-sbt-bridge\3.3.7\scala3-sbt-bridge-3.3.7.jar.[0m
-[0m[[0m[0mdebug[0m] [0m[0m[zinc] Running cached compiler 1cabbf67 for Scala Compiler version 3.3.7[0m
-[0m[[0m[0mdebug[0m] [0m[0m[zinc] The Scala compiler is invoked with:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	-scalajs[0m
-[0m[[0m[0mdebug[0m] [0m[0m	-classpath[0m
-[0m[[0m[0mdebug[0m] [0m[0m	C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\target\scala-3.3.7\classes;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-library_sjs1_3\3.3.7\scala3-library_sjs1_3-3.3.7.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-library_2.13\1.23.0\scalajs-library_2.13-1.23.0.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-dom_sjs1_3\2.8.1\scalajs-dom_sjs1_3-2.8.1.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala-library\2.13.18\scala-library-2.13.18.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-javalib\1.23.0\scalajs-javalib-1.23.0.jar;C:\Users\L\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-scalalib_2.13\2.13.18%2B1.23.0\scalajs-scalalib_2.13-2.13.18%2B1.23.0.jar[0m
-[0m[[0m[0mdebug[0m] [0m[0mScala compilation took 3.4199558 s[0m
+[0m[[0m[0mdebug[0m] [0m[0m	/home/ironlad/TUGAS/harvestflow/target/scala-3.3.7/classes:/home/ironlad/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_sjs1_3/3.3.7/scala3-library_sjs1_3-3.3.7.jar:/home/ironlad/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-js/scalajs-library_2.13/1.23.0/scalajs-library_2.13-1.23.0.jar:/home/ironlad/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-js/scalajs-dom_sjs1_3/2.8.1/scalajs-dom_sjs1_3-2.8.1.jar:/home/ironlad/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.18/scala-library-2.13.18.jar:/home/ironlad/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-js/scalajs-javalib/1.23.0/scalajs-javalib-1.23.0.jar:/home/ironlad/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-js/scalajs-scalalib_2.13/2.13.18%2B1.23.0/scalajs-scalalib_2.13-2.13.18%2B1.23.0.jar[0m
+[0m[[0m[0mdebug[0m] [0m[0mScala compilation took 2.330533065 s[0m
 [0m[[0m[0mdebug[0m] [0m[0mdone compiling[0m
 [0m[[0m[0mdebug[0m] [0m[0mNew invalidations:[0m
 [0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: [0m
 [0m[[0m[0mdebug[0m] [0m[0mPreviously invalidated, but (transitively) depend on new invalidations:[0m
 [0m[[0m[0mdebug[0m] [0m[0mFinal step, transitive dependencies:[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Set()[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.logic.pengiriman.hitungLaporan$package, harvestflow.Main, harvestflow.ui.StokView, harvestflow.ui.PanenView, harvestflow.ui.Dom, harvestflow.ui.LaporanView[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.Main by harvestflow.logic.pengiriman.hitungLaporan$package[0m
-[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.ui.LaporanView by harvestflow.ui.Dom[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: harvestflow.ui.PanenView[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding harvestflow.Main by harvestflow.ui.PanenView[0m
 [0m[[0m[0mdebug[0m] [0m[0mInvalidated macros due to upstream dependencies change: Set()[0m
 [0m[[0m[0mdebug[0m] [0m[0mNo classes were invalidated.[0m

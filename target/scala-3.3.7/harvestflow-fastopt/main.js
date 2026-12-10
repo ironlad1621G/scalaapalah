@@ -3585,10 +3585,6 @@ function $p_Lharvestflow_ui_PanenView$__pillLayak__Lharvestflow_model_LaporanPan
 }
 /** @constructor */
 function $c_Lharvestflow_ui_PanenView$() {
-  this.Lharvestflow_ui_PanenView$__f_sembilanTahap = null;
-  $n_Lharvestflow_ui_PanenView$ = this;
-  var elems = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)(["Membaca data panen", "Membersihkan kode komoditas", "Mengidentifikasi jenis komoditas", "Menentukan grade A, B, atau C", "Menghitung nilai jual", "Menyeleksi panen layak jual", "Menghitung total berat", "Estimasi pengiriman sesuai kapasitas truk", "Menampilkan laporan hasil panen"]));
-  this.Lharvestflow_ui_PanenView$__f_sembilanTahap = $m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(elems);
 }
 $c_Lharvestflow_ui_PanenView$.prototype = new $h_O();
 $c_Lharvestflow_ui_PanenView$.prototype.constructor = $c_Lharvestflow_ui_PanenView$;
@@ -3597,20 +3593,15 @@ function $h_Lharvestflow_ui_PanenView$() {
 }
 $h_Lharvestflow_ui_PanenView$.prototype = $c_Lharvestflow_ui_PanenView$.prototype;
 $c_Lharvestflow_ui_PanenView$.prototype.pasang__F1__F0__V = (function(ubah, ambil) {
-  var $x_1 = $m_Lharvestflow_ui_Dom$();
-  var this$1 = $n(this.Lharvestflow_ui_PanenView$__f_sembilanTahap);
-  var this$2 = $n($as_sci_List($f_sc_StrictOptimizedIterableOps__zipWithIndex__O(this$1)));
-  var f = ((x$1) => {
-    var x$1$1 = $as_T2(x$1);
-    if ((x$1$1 !== null)) {
-      var nama = $as_T($n(x$1$1)._1__O());
-      var i = $uI($n(x$1$1)._2__O());
-      return $m_sc_StringOps$().format$extension__T__sci_Seq__T("<div class=\"col-md-4\"><div class=\"hf-tahap\"><div class=\"no\">%02d</div><div class=\"nama\">%s</div></div></div>", $m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([((1 + i) | 0), nama])));
-    }
-    throw new $c_s_MatchError(x$1$1);
+  var $x_3 = $m_Lharvestflow_ui_Dom$();
+  var $x_2 = $m_Lharvestflow_ui_Dom$();
+  var this$2 = $n($m_Lharvestflow_storage_memory$package$().Lharvestflow_storage_memory$package$__f_daftarLahan);
+  var f = ((l) => {
+    var l$1 = $as_T(l);
+    return new $c_T2(l$1, l$1);
   });
   if ((this$2 === $m_sci_Nil$())) {
-    var this$3 = $m_sci_Nil$();
+    var $x_1 = $m_sci_Nil$();
   } else {
     var x0 = this$2.head__O();
     var h = new $c_sci_$colon$colon(f(x0), $m_sci_Nil$());
@@ -3623,23 +3614,27 @@ $c_Lharvestflow_ui_PanenView$.prototype.pasang__F1__F0__V = (function(ubah, ambi
       t = nx;
       rest = $as_sci_List($n(rest).tail__O());
     }
-    var this$3 = h;
+    var $x_1 = h;
   }
-  $x_1.setHtml__T__T__V("sembilan-tahap", $f_sc_IterableOnceOps__mkString__T__T__T__T(this$3, "", "", ""));
+  $x_3.setHtml__T__T__V("input-lahan", $x_2.opsi__sci_List__T($x_1));
   var $x_4 = $m_Lharvestflow_ui_Dom$();
-  var $x_3 = $m_Lharvestflow_ui_Dom$();
-  var this$5 = $n($m_Lharvestflow_storage_memory$package$().Lharvestflow_storage_memory$package$__f_daftarLahan);
-  var f$1 = ((l) => {
-    var l$1 = $as_T(l);
-    return new $c_T2(l$1, l$1);
+  var this$3 = $n($m_Lharvestflow_logic_panen_namaKomoditas$package$().Lharvestflow_logic_panen_namaKomoditas$package$__f_daftarKode);
+  var f$1 = ((x$1) => {
+    var x$1$1 = $as_T2(x$1);
+    if ((x$1$1 !== null)) {
+      var k = $as_T($n(x$1$1)._1__O());
+      var n = $as_T($n(x$1$1)._2__O());
+      return (((("<option value=\"" + k) + "\">") + n) + "</option>");
+    }
+    throw new $c_s_MatchError(x$1$1);
   });
-  if ((this$5 === $m_sci_Nil$())) {
-    var $x_2 = $m_sci_Nil$();
+  if ((this$3 === $m_sci_Nil$())) {
+    var this$4 = $m_sci_Nil$();
   } else {
-    var x0$2 = this$5.head__O();
+    var x0$2 = this$3.head__O();
     var h$1 = new $c_sci_$colon$colon(f$1(x0$2), $m_sci_Nil$());
     var t$1 = h$1;
-    var rest$1 = $as_sci_List(this$5.tail__O());
+    var rest$1 = $as_sci_List(this$3.tail__O());
     while ((rest$1 !== $m_sci_Nil$())) {
       var x0$3 = $n(rest$1).head__O();
       var nx$1 = new $c_sci_$colon$colon(f$1(x0$3), $m_sci_Nil$());
@@ -3647,27 +3642,24 @@ $c_Lharvestflow_ui_PanenView$.prototype.pasang__F1__F0__V = (function(ubah, ambi
       t$1 = nx$1;
       rest$1 = $as_sci_List($n(rest$1).tail__O());
     }
-    var $x_2 = h$1;
+    var this$4 = h$1;
   }
-  $x_4.setHtml__T__T__V("input-lahan", $x_3.opsi__sci_List__T($x_2));
+  $x_4.setHtml__T__T__V("daftar-kode", $f_sc_IterableOnceOps__mkString__T__T__T__T(this$4, "", "", ""));
+  var $x_6 = $m_Lharvestflow_ui_Dom$();
   var $x_5 = $m_Lharvestflow_ui_Dom$();
-  var this$6 = $n($m_Lharvestflow_logic_panen_namaKomoditas$package$().Lharvestflow_logic_panen_namaKomoditas$package$__f_daftarKode);
-  var f$2 = ((x$1$2) => {
-    var x$1$3 = $as_T2(x$1$2);
-    if ((x$1$3 !== null)) {
-      var k = $as_T($n(x$1$3)._1__O());
-      var n = $as_T($n(x$1$3)._2__O());
-      return (((("<option value=\"" + k) + "\">") + n) + "</option>");
-    }
-    throw new $c_s_MatchError(x$1$3);
+  var elem$1 = new $c_T2("Semua", "Semua komoditas");
+  var this$7 = $n($m_Lharvestflow_logic_panen_namaKomoditas$package$().Lharvestflow_logic_panen_namaKomoditas$package$__f_daftarKomoditas);
+  var f$2 = ((k$1) => {
+    var k$2 = $as_T(k$1);
+    return new $c_T2(k$2, k$2);
   });
-  if ((this$6 === $m_sci_Nil$())) {
-    var this$7 = $m_sci_Nil$();
+  if ((this$7 === $m_sci_Nil$())) {
+    var this$9 = $m_sci_Nil$();
   } else {
-    var x0$4 = this$6.head__O();
+    var x0$4 = this$7.head__O();
     var h$2 = new $c_sci_$colon$colon(f$2(x0$4), $m_sci_Nil$());
     var t$2 = h$2;
-    var rest$2 = $as_sci_List(this$6.tail__O());
+    var rest$2 = $as_sci_List(this$7.tail__O());
     while ((rest$2 !== $m_sci_Nil$())) {
       var x0$5 = $n(rest$2).head__O();
       var nx$2 = new $c_sci_$colon$colon(f$2(x0$5), $m_sci_Nil$());
@@ -3675,24 +3667,27 @@ $c_Lharvestflow_ui_PanenView$.prototype.pasang__F1__F0__V = (function(ubah, ambi
       t$2 = nx$2;
       rest$2 = $as_sci_List($n(rest$2).tail__O());
     }
-    var this$7 = h$2;
+    var this$9 = h$2;
   }
-  $x_5.setHtml__T__T__V("daftar-kode", $f_sc_IterableOnceOps__mkString__T__T__T__T(this$7, "", "", ""));
-  var $x_7 = $m_Lharvestflow_ui_Dom$();
-  var $x_6 = $m_Lharvestflow_ui_Dom$();
-  var elem$1 = new $c_T2("Semua", "Semua komoditas");
-  var this$10 = $n($m_Lharvestflow_logic_panen_namaKomoditas$package$().Lharvestflow_logic_panen_namaKomoditas$package$__f_daftarKomoditas);
-  var f$3 = ((k$1) => {
-    var k$2 = $as_T(k$1);
-    return new $c_T2(k$2, k$2);
+  var suffix = new $c_sci_$colon$colon(new $c_T2("Lainnya", "Lainnya"), $m_sci_Nil$());
+  var this$10 = $n(this$9.appendedAll__sc_IterableOnce__sci_List(suffix));
+  $x_6.setHtml__T__T__V("select-filter", $x_5.opsi__sci_List__T(new $c_sci_$colon$colon(elem$1, this$10)));
+  var $x_9 = $m_Lharvestflow_ui_Dom$();
+  var $x_8 = $m_Lharvestflow_ui_Dom$();
+  var this$12 = $n($m_Lharvestflow_logic_grading_hitungNilai$package$().Lharvestflow_logic_grading_hitungNilai$package$__f_skemaHarga);
+  var f$3 = ((s) => {
+    var s$1 = $as_T2(s);
+    var _1 = $n(s$1)._1__O();
+    var _2 = ("Harga: " + String($n(s$1)._1__O()));
+    return new $c_T2(_1, _2);
   });
-  if ((this$10 === $m_sci_Nil$())) {
-    var this$12 = $m_sci_Nil$();
+  if ((this$12 === $m_sci_Nil$())) {
+    var $x_7 = $m_sci_Nil$();
   } else {
-    var x0$6 = this$10.head__O();
+    var x0$6 = this$12.head__O();
     var h$3 = new $c_sci_$colon$colon(f$3(x0$6), $m_sci_Nil$());
     var t$3 = h$3;
-    var rest$3 = $as_sci_List(this$10.tail__O());
+    var rest$3 = $as_sci_List(this$12.tail__O());
     while ((rest$3 !== $m_sci_Nil$())) {
       var x0$7 = $n(rest$3).head__O();
       var nx$3 = new $c_sci_$colon$colon(f$3(x0$7), $m_sci_Nil$());
@@ -3700,64 +3695,36 @@ $c_Lharvestflow_ui_PanenView$.prototype.pasang__F1__F0__V = (function(ubah, ambi
       t$3 = nx$3;
       rest$3 = $as_sci_List($n(rest$3).tail__O());
     }
-    var this$12 = h$3;
+    var $x_7 = h$3;
   }
-  var suffix = new $c_sci_$colon$colon(new $c_T2("Lainnya", "Lainnya"), $m_sci_Nil$());
-  var this$13 = $n(this$12.appendedAll__sc_IterableOnce__sci_List(suffix));
-  $x_7.setHtml__T__T__V("select-filter", $x_6.opsi__sci_List__T(new $c_sci_$colon$colon(elem$1, this$13)));
-  var $x_10 = $m_Lharvestflow_ui_Dom$();
-  var $x_9 = $m_Lharvestflow_ui_Dom$();
-  var this$15 = $n($m_Lharvestflow_logic_grading_hitungNilai$package$().Lharvestflow_logic_grading_hitungNilai$package$__f_skemaHarga);
-  var f$4 = ((s) => {
-    var s$1 = $as_T2(s);
-    var _1 = $n(s$1)._1__O();
-    var _2 = ("Harga: " + String($n(s$1)._1__O()));
-    return new $c_T2(_1, _2);
-  });
-  if ((this$15 === $m_sci_Nil$())) {
-    var $x_8 = $m_sci_Nil$();
-  } else {
-    var x0$8 = this$15.head__O();
-    var h$4 = new $c_sci_$colon$colon(f$4(x0$8), $m_sci_Nil$());
-    var t$4 = h$4;
-    var rest$4 = $as_sci_List(this$15.tail__O());
-    while ((rest$4 !== $m_sci_Nil$())) {
-      var x0$9 = $n(rest$4).head__O();
-      var nx$4 = new $c_sci_$colon$colon(f$4(x0$9), $m_sci_Nil$());
-      $n(t$4).sci_$colon$colon__f_next = nx$4;
-      t$4 = nx$4;
-      rest$4 = $as_sci_List($n(rest$4).tail__O());
-    }
-    var $x_8 = h$4;
-  }
-  $x_10.setHtml__T__T__V("select-skema", $x_9.opsi__sci_List__T($x_8));
-  var $x_12 = $m_Lharvestflow_ui_Dom$();
-  var $x_11 = $m_sc_StringOps$();
+  $x_9.setHtml__T__T__V("select-skema", $x_8.opsi__sci_List__T($x_7));
+  var $x_11 = $m_Lharvestflow_ui_Dom$();
+  var $x_10 = $m_sc_StringOps$();
   var x = $as_T(new Date().toISOString());
-  $x_12.isi__T__T__V("input-tanggal", $x_11.take$extension__T__I__T(x, 10));
+  $x_11.isi__T__T__V("input-tanggal", $x_10.take$extension__T__I__T(x, 10));
   $m_Lharvestflow_ui_Dom$().el__T__Lorg_scalajs_dom_Element("form-panen").onsubmit = ((e) => {
     e.preventDefault();
-    matchResult3: {
-      var x7 = $m_Lharvestflow_logic_panen_buatPanen$package$().buatPanen__T__T__T__T__sci_List__s_util_Either($m_Lharvestflow_ui_Dom$().nilai__T__T("input-tanggal"), $m_Lharvestflow_ui_Dom$().nilai__T__T("input-lahan"), $m_Lharvestflow_ui_Dom$().nilai__T__T("input-kode"), $m_Lharvestflow_ui_Dom$().nilai__T__T("input-berat"), $n($as_Lharvestflow_model_AppState($n(ambil).apply__O())).Lharvestflow_model_AppState__f_panen);
-      if ((x7 instanceof $c_s_util_Right)) {
-        var p = $as_Lharvestflow_model_Panen($n($as_s_util_Right(x7)).s_util_Right__f_value);
+    matchResult2: {
+      var x4 = $m_Lharvestflow_logic_panen_buatPanen$package$().buatPanen__T__T__T__T__sci_List__s_util_Either($m_Lharvestflow_ui_Dom$().nilai__T__T("input-tanggal"), $m_Lharvestflow_ui_Dom$().nilai__T__T("input-lahan"), $m_Lharvestflow_ui_Dom$().nilai__T__T("input-kode"), $m_Lharvestflow_ui_Dom$().nilai__T__T("input-berat"), $n($as_Lharvestflow_model_AppState($n(ambil).apply__O())).Lharvestflow_model_AppState__f_panen);
+      if ((x4 instanceof $c_s_util_Right)) {
+        var p = $as_Lharvestflow_model_Panen($n($as_s_util_Right(x4)).s_util_Right__f_value);
         $n(ubah).apply__O__O(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$1) => {
           var _$1$1 = $as_Lharvestflow_model_AppState(_$1);
           return $m_Lharvestflow_model_AppState$().tambahPanen__Lharvestflow_model_AppState__Lharvestflow_model_Panen__Lharvestflow_model_AppState(_$1$1, p);
         })));
         $m_Lharvestflow_ui_Dom$().kosongkan__sci_Seq__V($m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T.getArrayOf().constr)(["input-kode", "input-berat"])));
-        var $x_14 = $m_Lharvestflow_ui_Dom$();
         var $x_13 = $m_Lharvestflow_ui_Dom$();
+        var $x_12 = $m_Lharvestflow_ui_Dom$();
         var value = (((((((("\"" + $n(p).Lharvestflow_model_Panen__f_kode) + "\" dibersihkan menjadi ") + String($n($m_Lharvestflow_logic_panen_identifikasiKomoditas$package$().Lharvestflow_logic_panen_identifikasiKomoditas$package$__f_kodeBersih).apply__O__O($n(p).Lharvestflow_model_Panen__f_kode))) + " (") + String($n($m_Lharvestflow_logic_panen_identifikasiKomoditas$package$().Lharvestflow_logic_panen_identifikasiKomoditas$package$__f_identifikasiKomoditas).apply__O__O($n(p).Lharvestflow_model_Panen__f_kode))) + "), ") + $n(p).Lharvestflow_model_Panen__f_beratKg) + " kg ditambahkan");
-        $x_14.setHtml__T__T__V("pesan-panen", $x_13.alert__s_util_Either__T(new $c_s_util_Right(value)));
-        break matchResult3;
+        $x_13.setHtml__T__T__V("pesan-panen", $x_12.alert__s_util_Either__T(new $c_s_util_Right(value)));
+        break matchResult2;
       }
-      if ((x7 instanceof $c_s_util_Left)) {
-        var galat = $as_T($n($as_s_util_Left(x7)).s_util_Left__f_value);
+      if ((x4 instanceof $c_s_util_Left)) {
+        var galat = $as_T($n($as_s_util_Left(x4)).s_util_Left__f_value);
         $m_Lharvestflow_ui_Dom$().setHtml__T__T__V("pesan-panen", $m_Lharvestflow_ui_Dom$().alert__s_util_Either__T(new $c_s_util_Left(galat)));
-        break matchResult3;
+        break matchResult2;
       }
-      throw new $c_s_MatchError(x7);
+      throw new $c_s_MatchError(x4);
     }
   });
   $m_Lharvestflow_ui_Dom$().el__T__Lorg_scalajs_dom_Element("btn-muat-contoh").onclick = ((e$2) => {
@@ -3768,24 +3735,24 @@ $c_Lharvestflow_ui_PanenView$.prototype.pasang__F1__F0__V = (function(ubah, ambi
       var panen = $m_Lharvestflow_storage_memory$package$().Lharvestflow_storage_memory$package$__f_dataContoh;
       var pesanan = $m_Lharvestflow_storage_memory$package$().Lharvestflow_storage_memory$package$__f_pesananContoh;
       $n(_$2$1);
+      var this$17 = $n(_$2$1);
+      var langkah = this$17.Lharvestflow_model_AppState__f_langkah;
+      var this$18 = $n(_$2$1);
+      var skemaHarga = this$18.Lharvestflow_model_AppState__f_skemaHarga;
+      var this$19 = $n(_$2$1);
+      var filterKomoditas = this$19.Lharvestflow_model_AppState__f_filterKomoditas;
       var this$20 = $n(_$2$1);
-      var langkah = this$20.Lharvestflow_model_AppState__f_langkah;
+      var kapasitasTruk = this$20.Lharvestflow_model_AppState__f_kapasitasTruk;
       var this$21 = $n(_$2$1);
-      var skemaHarga = this$21.Lharvestflow_model_AppState__f_skemaHarga;
-      var this$22 = $n(_$2$1);
-      var filterKomoditas = this$22.Lharvestflow_model_AppState__f_filterKomoditas;
-      var this$23 = $n(_$2$1);
-      var kapasitasTruk = this$23.Lharvestflow_model_AppState__f_kapasitasTruk;
-      var this$24 = $n(_$2$1);
-      var biayaPerTrip = this$24.Lharvestflow_model_AppState__f_biayaPerTrip;
+      var biayaPerTrip = this$21.Lharvestflow_model_AppState__f_biayaPerTrip;
       return new $c_Lharvestflow_model_AppState(langkah, panen, pesanan, skemaHarga, filterKomoditas, kapasitasTruk, biayaPerTrip);
     })));
   });
   $m_Lharvestflow_ui_Dom$().padaAksi__T__F1__V("hapus-panen", new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((b) => {
-    var this$26 = $n($m_Lharvestflow_ui_Dom$().angkaAttr__Lorg_scalajs_dom_HTMLElement__T__s_Option(b, "data-id"));
-    if ((!this$26.isEmpty__Z())) {
-      var x0$10 = this$26.get__O();
-      var id = $uI(x0$10);
+    var this$23 = $n($m_Lharvestflow_ui_Dom$().angkaAttr__Lorg_scalajs_dom_HTMLElement__T__s_Option(b, "data-id"));
+    if ((!this$23.isEmpty__Z())) {
+      var x0$8 = this$23.get__O();
+      var id = $uI(x0$8);
       $n(ubah).apply__O__O(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$3) => {
         var _$3$1 = $as_Lharvestflow_model_AppState(_$3);
         return $m_Lharvestflow_model_AppState$().hapusPanen__Lharvestflow_model_AppState__I__Lharvestflow_model_AppState(_$3$1, id);
@@ -3796,55 +3763,55 @@ $c_Lharvestflow_ui_PanenView$.prototype.pasang__F1__F0__V = (function(ubah, ambi
     var _$5$1 = $as_Lharvestflow_model_AppState(_$5);
     var komoditas = $m_Lharvestflow_ui_Dom$().nilai__T__T("select-filter");
     $n(_$5$1);
+    var this$25 = $n(_$5$1);
+    var langkah$1 = this$25.Lharvestflow_model_AppState__f_langkah;
+    var this$26 = $n(_$5$1);
+    var panen$1 = this$26.Lharvestflow_model_AppState__f_panen;
+    var this$27 = $n(_$5$1);
+    var pesanan$1 = this$27.Lharvestflow_model_AppState__f_pesanan;
     var this$28 = $n(_$5$1);
-    var langkah$1 = this$28.Lharvestflow_model_AppState__f_langkah;
+    var skemaHarga$1 = this$28.Lharvestflow_model_AppState__f_skemaHarga;
     var this$29 = $n(_$5$1);
-    var panen$1 = this$29.Lharvestflow_model_AppState__f_panen;
+    var kapasitasTruk$1 = this$29.Lharvestflow_model_AppState__f_kapasitasTruk;
     var this$30 = $n(_$5$1);
-    var pesanan$1 = this$30.Lharvestflow_model_AppState__f_pesanan;
-    var this$31 = $n(_$5$1);
-    var skemaHarga$1 = this$31.Lharvestflow_model_AppState__f_skemaHarga;
-    var this$32 = $n(_$5$1);
-    var kapasitasTruk$1 = this$32.Lharvestflow_model_AppState__f_kapasitasTruk;
-    var this$33 = $n(_$5$1);
-    var biayaPerTrip$1 = this$33.Lharvestflow_model_AppState__f_biayaPerTrip;
+    var biayaPerTrip$1 = this$30.Lharvestflow_model_AppState__f_biayaPerTrip;
     return new $c_Lharvestflow_model_AppState(langkah$1, panen$1, pesanan$1, skemaHarga$1, komoditas, kapasitasTruk$1, biayaPerTrip$1);
   }))));
   $m_Lharvestflow_ui_Dom$().el__T__Lorg_scalajs_dom_Element("select-skema").onchange = ((_$6) => $n(ubah).apply__O__O(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$7) => {
     var _$7$1 = $as_Lharvestflow_model_AppState(_$7);
-    var nama$1 = $m_Lharvestflow_ui_Dom$().nilai__T__T("select-skema");
+    var nama = $m_Lharvestflow_ui_Dom$().nilai__T__T("select-skema");
     $n(_$7$1);
+    var this$33 = $n(_$7$1);
+    var langkah$2 = this$33.Lharvestflow_model_AppState__f_langkah;
+    var this$34 = $n(_$7$1);
+    var panen$2 = this$34.Lharvestflow_model_AppState__f_panen;
+    var this$35 = $n(_$7$1);
+    var pesanan$2 = this$35.Lharvestflow_model_AppState__f_pesanan;
     var this$36 = $n(_$7$1);
-    var langkah$2 = this$36.Lharvestflow_model_AppState__f_langkah;
+    var filterKomoditas$1 = this$36.Lharvestflow_model_AppState__f_filterKomoditas;
     var this$37 = $n(_$7$1);
-    var panen$2 = this$37.Lharvestflow_model_AppState__f_panen;
+    var kapasitasTruk$2 = this$37.Lharvestflow_model_AppState__f_kapasitasTruk;
     var this$38 = $n(_$7$1);
-    var pesanan$2 = this$38.Lharvestflow_model_AppState__f_pesanan;
-    var this$39 = $n(_$7$1);
-    var filterKomoditas$1 = this$39.Lharvestflow_model_AppState__f_filterKomoditas;
-    var this$40 = $n(_$7$1);
-    var kapasitasTruk$2 = this$40.Lharvestflow_model_AppState__f_kapasitasTruk;
-    var this$41 = $n(_$7$1);
-    var biayaPerTrip$2 = this$41.Lharvestflow_model_AppState__f_biayaPerTrip;
-    return new $c_Lharvestflow_model_AppState(langkah$2, panen$2, pesanan$2, nama$1, filterKomoditas$1, kapasitasTruk$2, biayaPerTrip$2);
+    var biayaPerTrip$2 = this$38.Lharvestflow_model_AppState__f_biayaPerTrip;
+    return new $c_Lharvestflow_model_AppState(langkah$2, panen$2, pesanan$2, nama, filterKomoditas$1, kapasitasTruk$2, biayaPerTrip$2);
   }))));
   $m_Lharvestflow_ui_Dom$().el__T__Lorg_scalajs_dom_Element("btn-reset-filter").onclick = ((e$3) => {
     e$3.preventDefault();
     return $n(ubah).apply__O__O(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((s$2) => {
       var s$3 = $as_Lharvestflow_model_AppState(s$2);
       $n(s$3);
+      var this$41 = $n(s$3);
+      var langkah$3 = this$41.Lharvestflow_model_AppState__f_langkah;
+      var this$42 = $n(s$3);
+      var panen$3 = this$42.Lharvestflow_model_AppState__f_panen;
+      var this$43 = $n(s$3);
+      var pesanan$3 = this$43.Lharvestflow_model_AppState__f_pesanan;
       var this$44 = $n(s$3);
-      var langkah$3 = this$44.Lharvestflow_model_AppState__f_langkah;
+      var skemaHarga$2 = this$44.Lharvestflow_model_AppState__f_skemaHarga;
       var this$45 = $n(s$3);
-      var panen$3 = this$45.Lharvestflow_model_AppState__f_panen;
+      var kapasitasTruk$3 = this$45.Lharvestflow_model_AppState__f_kapasitasTruk;
       var this$46 = $n(s$3);
-      var pesanan$3 = this$46.Lharvestflow_model_AppState__f_pesanan;
-      var this$47 = $n(s$3);
-      var skemaHarga$2 = this$47.Lharvestflow_model_AppState__f_skemaHarga;
-      var this$48 = $n(s$3);
-      var kapasitasTruk$3 = this$48.Lharvestflow_model_AppState__f_kapasitasTruk;
-      var this$49 = $n(s$3);
-      var biayaPerTrip$3 = this$49.Lharvestflow_model_AppState__f_biayaPerTrip;
+      var biayaPerTrip$3 = this$46.Lharvestflow_model_AppState__f_biayaPerTrip;
       var s$4 = new $c_Lharvestflow_model_AppState(langkah$3, panen$3, pesanan$3, skemaHarga$2, "Semua", kapasitasTruk$3, biayaPerTrip$3);
       var langkah$4 = s$4.Lharvestflow_model_AppState__f_langkah;
       var panen$4 = s$4.Lharvestflow_model_AppState__f_panen;

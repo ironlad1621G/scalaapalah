@@ -1,27 +1,27 @@
-[0m[[0m[0minfo[0m] [0m[0mFast optimizing C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\target\scala-3.3.7\harvestflow-fastopt[0m
-[0m[[0m[0mdebug[0m] [0m[0mLinker: Compute reachability: 653514 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mLinker: Assemble LinkedClasses: 119606 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mLinker: 817999 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mDesugarer: Desugar: 63355 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mDesugarer: 64552 us[0m
+[0m[[0m[0minfo[0m] [0m[0mFast optimizing /home/ironlad/TUGAS/harvestflow/target/scala-3.3.7/harvestflow-fastopt[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: Compute reachability: 212663 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: Assemble LinkedClasses: 22378 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: 247169 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mDesugarer: Desugar: 13074 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mDesugarer: 13417 us[0m
 [0m[[0m[0mdebug[0m] [0m[0mOptimizer: Batch mode: true[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Incremental part: 514317 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Elidable constructors: 17104 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizing 5701 methods.[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizer part: 1159624 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: 1715151 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mRefiner: Compute reachability: 146956 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mRefiner: Assemble LinkedClasses: 24922 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mRefiner: 175856 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Calculate Dependency Info: 6948 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Analyze Modules: 1850 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Assemble Modules: 13072 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: 26996 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mEmitter: Generate Classes: 1433471 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mEmitter: Write trees: 61377 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Incremental part: 44438 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Elidable constructors: 5319 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizing 5699 methods.[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizer part: 349787 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: 407078 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: Compute reachability: 73790 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: Assemble LinkedClasses: 10549 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: 85949 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Calculate Dependency Info: 1889 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Analyze Modules: 646 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Assemble Modules: 5212 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: 8998 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Generate Classes: 429123 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Write trees: 23779 us[0m
 [0m[[0m[0mdebug[0m] [0m[0mEmitter: Class tree cache stats: reused: 0 -- invalidated: 551[0m
 [0m[[0m[0mdebug[0m] [0m[0mEmitter: Method tree cache stats: reused: 0 -- invalidated: 2362[0m
 [0m[[0m[0mdebug[0m] [0m[0mEmitter: Pre prints: 3470[0m
-[0m[[0m[0mdebug[0m] [0m[0mEmitter: 1567344 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mBasicBackend: Write result: 95744 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: 484277 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mBasicBackend: Write result: 40425 us[0m
 [0m[[0m[0mdebug[0m] [0m[0mBasicBackend: total modules: 1; re-written: 1[0m

@@ -15,20 +15,9 @@ import Dom.*
 //       d. Grade & seleksi.
 // ============================================================
 object PanenView:
-
-  val sembilanTahap: List[String] = List(
-    "Membaca data panen", "Membersihkan kode komoditas", "Mengidentifikasi jenis komoditas",
-    "Menentukan grade A, B, atau C", "Menghitung nilai jual", "Menyeleksi panen layak jual",
-    "Menghitung total berat", "Estimasi pengiriman sesuai kapasitas truk", "Menampilkan laporan hasil panen"
-  )
-
-  // ---------------- pasang event ----------------
+  
 
   def pasang(ubah: Ubah, ambil: () => AppState): Unit =
-    setHtml("sembilan-tahap",
-      sembilanTahap.zipWithIndex.map { case (nama, i) =>
-        f"""<div class="col-md-4"><div class="hf-tahap"><div class="no">${i + 1}%02d</div><div class="nama">$nama</div></div></div>"""
-      }.mkString)
     setHtml("input-lahan", opsi(daftarLahan.map(l => (l, l))))
     setHtml("daftar-kode", daftarKode.map { case (k, n) => s"""<option value="$k">$n</option>""" }.mkString)
     setHtml("select-filter", opsi(("Semua", "Semua komoditas") :: daftarKomoditas.map(k => (k, k)) ++ List(("Lainnya", "Lainnya"))))
