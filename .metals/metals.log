@@ -134,3 +134,66 @@ WARNING: Could not find text document for C:\Users\L\OneDrive\Dokumen\IF Fasilko
 2026.12.10 15:08:23 INFO  shutting down Metals
 2026.12.10 15:08:23 INFO  Shut down connection with build server.
 2026.12.10 15:08:23 INFO  Exiting server
+2026.12.10 15:08:33 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro' for client Visual Studio Code 1.149.1.
+2026.12.10 15:08:33 INFO  Memory monitor started
+2026.12.10 15:08:34 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.10 15:08:34 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:08:36 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:08:36 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:08:36 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:08:36 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+Des 10, 2026 3:08:36 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Des 10, 2026 3:08:36 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+2026.12.10 15:08:36 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:08:36 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:09:17 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:09:17 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:09:19 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:11:40 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:22:08 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Des 10, 2026 3:22:09 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 20
+2026.12.10 15:22:09 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:22:08 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Des 10, 2026 3:22:09 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.12.10 15:22:08 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:22:09 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:22:11 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:22:11 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:22:34 INFO  no build target found for c:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:23:18 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\ui\Views.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:23:18 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\ui\Views.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Des 10, 2026 3:23:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 35
+2026.12.10 15:23:18 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\ui\Views.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:23:18 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\ui\Views.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:23:18 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\ui\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:23:18 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\ui\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Des 10, 2026 3:23:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 42
+2026.12.10 15:23:19 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\ui\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:23:35 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\ui\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:23:35 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\logic\EstimasiLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Des 10, 2026 3:23:35 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 52
+2026.12.10 15:23:35 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\logic\EstimasiLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:23:35 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\logic\EstimasiLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:24:40 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\logic\EstimasiLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:24:45 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\logic\EstimasiLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:25:20 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\main\scala\harvestflow\logic\EstimasiLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:25:20 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\test\scala\harvestflow\LogicTest.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Des 10, 2026 3:25:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 73
+2026.12.10 15:25:20 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\test\scala\harvestflow\LogicTest.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:25:20 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\test\scala\harvestflow\LogicTest.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:25:21 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\test\scala\harvestflow\LogicTest.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:25:52 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\test\scala\harvestflow\LogicTest.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:25:52 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\test\scala\harvestflow\LogicTest.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:25:54 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\src\test\scala\harvestflow\LogicTest.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:38:29 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 15:38:29 WARN  no build target for: C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt
+2026.12.10 15:38:29 WARN  no build target for: C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\project\plugins.sbt
+2026.12.10 15:38:29 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.8
