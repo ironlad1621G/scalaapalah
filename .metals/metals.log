@@ -1,0 +1,136 @@
+2026.12.10 14:04:41 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro' for client Visual Studio Code 1.149.1.
+2026.12.10 14:04:41 INFO  Memory monitor started
+2026.12.10 14:04:41 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.10 14:04:42 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 14:04:45 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.10 14:04:45 INFO  Attempting to connect to the build server...
+2026.12.10 14:04:45 INFO  Running BSP server List(C:\Program Files\scala-cli-x86_64-pc-win32\scala-cli.exe, bsp, --json-options, C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\.scala-build\ide-options-v2.json, --json-launcher-options, C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\.scala-build\ide-launcher-options.json, --envs-file, C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\.scala-build\ide-envs.json, C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\main.scala)
+2026.12.10 14:04:45 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\.metals\bsp.trace.json or C:\Users\L\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.12.10 14:04:46 INFO  time: Connected to build server in 1.42s
+2026.12.10 14:04:46 INFO  Connected to Build server: scala-cli v1.15.0
+2026.12.10 14:04:46 INFO  time: Imported build in 0.15s
+2026.12.10 14:04:47 INFO  compiling fangpro_41e103cfb2-413901cac8 (1 scala source)
+2026.12.10 14:04:49 INFO  time: compiled Fangpro_41e103cfb2-413901cac8 in 2.18s
+Des 10, 2026 2:04:52 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.10 14:07:16 ERROR Error downloading Dependency(org.scala-lang:scala3-presentation-compiler_3, 3.8.4, Configuration(), Set(), Publication(, Type(), Extension(), Classifier()), false, true)
+coursier.error.FetchError$DownloadingArtifacts: Error fetching artifacts:
+https://repo1.maven.org/maven2/org/scala-lang/scala3-presentation-compiler_3/3.8.4/scala3-presentation-compiler_3-3.8.4.jar: download error: Caught java.net.SocketException (Connection reset) while downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-presentation-compiler_3/3.8.4/scala3-presentation-compiler_3-3.8.4.jar
+https://repo1.maven.org/maven2/com/google/guava/guava/33.2.1-jre/guava-33.2.1-jre.jar: download error: Caught java.net.SocketException (Connection reset) while downloading https://repo1.maven.org/maven2/com/google/guava/guava/33.2.1-jre/guava-33.2.1-jre.jar
+
+	at coursier.Artifacts$.$anonfun$fetchArtifacts$9(Artifacts.scala:505)
+	at coursier.util.Task$.$anonfun$flatMap$extension$1(Task.scala:14)
+	at coursier.util.Task$.$anonfun$flatMap$extension$1$adapted(Task.scala:14)
+	at coursier.util.Task$.wrap(Task.scala:82)
+	at coursier.util.Task$.$anonfun$flatMap$2(Task.scala:14)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(Thread.java:840)
+Caused by: coursier.cache.ArtifactError$DownloadError: download error: Caught java.net.SocketException (Connection reset) while downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-presentation-compiler_3/3.8.4/scala3-presentation-compiler_3-3.8.4.jar
+	at coursier.cache.internal.Downloader$.coursier$cache$internal$Downloader$$downloading(Downloader.scala:948)
+	at coursier.cache.internal.Downloader$Blocking$.remote(Downloader.scala:475)
+	at coursier.cache.internal.Downloader.$anonfun$remote$6(Downloader.scala:608)
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:691)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:500)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(Thread.java:840)
+Caused by: java.net.SocketException: Connection reset
+	at sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:328)
+	at sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)
+	at sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)
+	at java.net.Socket$SocketInputStream.read(Socket.java:966)
+	at sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:484)
+	at sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:478)
+	at sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1509)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1424)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at sun.net.www.protocol.https.HttpsClient.afterConnect(HttpsClient.java:596)
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:190)
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719)
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644)
+	at java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:529)
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:308)
+	at coursier.cache.CacheUrl$.redirectTo(CacheUrl.scala:177)
+	at coursier.cache.CacheUrl$.redirect(CacheUrl.scala:192)
+	at coursier.cache.CacheUrl$.urlConnectionMaybePartial(CacheUrl.scala:348)
+	at coursier.cache.ConnectionBuilder.connectionMaybePartial(ConnectionBuilder.scala:50)
+	at coursier.cache.ConnectionBuilder.connection(ConnectionBuilder.scala:29)
+	at coursier.cache.internal.Downloader$.coursier$cache$internal$Downloader$$contentLength(Downloader.scala:987)
+	at coursier.cache.internal.Downloader$Blocking$.progress$1(Downloader.scala:389)
+	at coursier.cache.internal.Downloader$Blocking$.checkDownload(Downloader.scala:446)
+	at coursier.cache.internal.Downloader$Blocking$.$anonfun$remote$4(Downloader.scala:475)
+	at scala.Option.orElse(Option.scala:477)
+	at coursier.cache.internal.Downloader$.$anonfun$downloading$1(Downloader.scala:907)
+	at coursier.cache.internal.Retry.loop$1(Retry.scala:25)
+	at coursier.cache.internal.Retry.retryOpt0(Retry.scala:43)
+	at coursier.cache.internal.Downloader$.coursier$cache$internal$Downloader$$downloading(Downloader.scala:916)
+	at coursier.cache.internal.Downloader$Blocking$.remote(Downloader.scala:475)
+	at coursier.cache.internal.Downloader.$anonfun$remote$6(Downloader.scala:608)
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:691)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:500)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(Thread.java:840)
+
+2026.12.10 14:07:16 INFO  Using coursier binary at C:\Users\L\.metals\cs.exe
+2026.12.10 14:07:16 INFO  Running coursier with command C:\Users\L\.metals\cs.exe, using it to fetch dependency
+2026.12.10 14:07:16 ERROR Downloading https://repo1.maven.org/maven2/com/google/code/gson/gson/2.15.0/gson-2.15.0.pom
+Des 10, 2026 2:07:21 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Des 10, 2026 2:07:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+Des 10, 2026 2:07:21 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Des 10, 2026 2:07:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15
+2026.12.10 14:07:26 ERROR Downloaded https://repo1.maven.org/maven2/com/google/code/gson/gson/2.15.0/gson-2.15.0.pom
+2026.12.10 14:07:26 ERROR Downloading https://repo1.maven.org/maven2/com/google/code/gson/gson-parent/2.15.0/gson-parent-2.15.0.pom
+2026.12.10 14:07:26 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.10 14:07:27 ERROR Downloaded https://repo1.maven.org/maven2/com/google/code/gson/gson-parent/2.15.0/gson-parent-2.15.0.pom
+2026.12.10 14:07:27 ERROR Downloading https://repo1.maven.org/maven2/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar
+2026.12.10 14:07:31 ERROR Downloaded https://repo1.maven.org/maven2/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar
+2026.12.10 14:07:38 INFO  time: indexed workspace in 2m52s
+Des 10, 2026 2:07:39 PM scala.meta.internal.mtags.Semanticdbs$ loadResolvedTextDocument
+WARNING: Could not find text document for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala, semanticdbdocuments's relative paths were: main.scala
+Des 10, 2026 2:07:39 PM scala.meta.internal.mtags.Semanticdbs$ loadResolvedTextDocument
+WARNING: Could not find text document for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala, semanticdbdocuments's relative paths were: main.scala
+Des 10, 2026 2:07:39 PM scala.meta.internal.mtags.Semanticdbs$ loadResolvedTextDocument
+WARNING: Could not find text document for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala, semanticdbdocuments's relative paths were: main.scala
+Des 10, 2026 2:07:40 PM scala.meta.internal.mtags.Semanticdbs$ loadResolvedTextDocument
+WARNING: Could not find text document for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\Main.scala, semanticdbdocuments's relative paths were: main.scala
+2026.12.10 14:36:52 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:36:52 WARN  no build target for: C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt
+2026.12.10 14:36:52 WARN  no build target for: C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt
+2026.12.10 14:36:52 WARN  no build target for: C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\project\plugins.sbt
+2026.12.10 14:36:52 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:40:03 WARN  no build target for: C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt
+2026.12.10 14:40:03 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:40:03 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:40:03 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:40:03 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:40:04 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:40:04 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:40:05 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:42:09 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:49:41 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:49:42 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:49:42 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:49:42 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:49:42 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:49:44 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:49:44 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:49:44 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 14:52:09 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 15:03:38 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 15:06:57 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 15:08:20 INFO  no build target found for C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\build.sbt. Using presentation compiler with project's scala-library version: 3.8.4
+2026.12.10 15:08:23 INFO  Shutting down server
+2026.12.10 15:08:23 INFO  Memory monitor stopped
+2026.12.10 15:08:23 INFO  shutting down Metals
+2026.12.10 15:08:23 INFO  Shut down connection with build server.
+2026.12.10 15:08:23 INFO  Exiting server

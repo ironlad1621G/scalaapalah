@@ -1,0 +1,27 @@
+[0m[[0m[0minfo[0m] [0m[0mFast optimizing C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Fangpro\target\scala-3.3.7\harvestflow-fastopt[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: Compute reachability: 505518 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: Assemble LinkedClasses: 48357 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: 601829 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mDesugarer: Desugar: 34735 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mDesugarer: 35680 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Batch mode: true[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Incremental part: 202587 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Elidable constructors: 6023 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizing 5747 methods.[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizer part: 909314 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: 1132229 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: Compute reachability: 117342 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: Assemble LinkedClasses: 27090 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: 147561 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Calculate Dependency Info: 3560 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Analyze Modules: 1198 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Assemble Modules: 9393 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: 16484 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Generate Classes: 1637417 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Write trees: 54302 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Class tree cache stats: reused: 0 -- invalidated: 554[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Method tree cache stats: reused: 0 -- invalidated: 2376[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Pre prints: 3493[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: 1755302 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mBasicBackend: Write result: 93848 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mBasicBackend: total modules: 1; re-written: 1[0m

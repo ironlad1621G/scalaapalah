@@ -1,0 +1,2 @@
+[0m[[0m[31merror[0m] [0m[0mMultiple main classes (harvestflow.ui.Main, hasilPanen) were found. You can explicitly specify the one you want with `mainClass := Some(...)` or with `scalaJSMainModuleInitializer := Some(...)`[0m
+[0m[[0m[31merror[0m] [0m[0m(Compile / [31mscalaJSModuleInitializers[0m) Multiple main classes (harvestflow.ui.Main, hasilPanen) were found. You can explicitly specify the one you want with `mainClass := Some(...)` or with `scalaJSMainModuleInitializer := Some(...)`[0m
