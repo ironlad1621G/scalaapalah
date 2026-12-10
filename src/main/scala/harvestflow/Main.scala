@@ -25,7 +25,7 @@ object Main:
     render()
 
   def main(args: Array[String]): Unit =
-    LoginView.pasang(ubah)
+    tampil("peringatan-js", false)
     PanenView.pasang(ubah, ambil)
     StokView.pasang(ubah, ambil)
     pasangNavigasi()
@@ -62,13 +62,11 @@ object Main:
   // ---------- render ----------
 
   private def render(): Unit =
-    LoginView.render(state)
-    if state.pengguna.isDefined then
-      val h: HasilProses = prosesSemua(state)
-      (1 to AppState.jumlahLangkah).foreach(n => tampil(s"langkah-$n", n == state.langkah))
-      setHtml("stepper", stepper(state.langkah))
-      el[html.Button]("btn-kembali").disabled = state.langkah == 1
-      setHtml("btn-lanjut", labelLanjut(state.langkah))
-      PanenView.render(state, h)
-      StokView.render(state, h)
-      LaporanView.render(state, h)
+    val h: HasilProses = prosesSemua(state)
+    (1 to AppState.jumlahLangkah).foreach(n => tampil(s"langkah-$n", n == state.langkah))
+    setHtml("stepper", stepper(state.langkah))
+    el[html.Button]("btn-kembali").disabled = state.langkah == 1
+    setHtml("btn-lanjut", labelLanjut(state.langkah))
+    PanenView.render(state, h)
+    StokView.render(state, h)
+    LaporanView.render(state, h)

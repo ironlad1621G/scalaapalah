@@ -8,9 +8,6 @@ body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; c
 .hf-divider { width: 1px; height: 22px; background: #d9d9d9; margin: 0 1rem; }
 .hf-tagline { font-size: .78rem; color: #6b6b6b; }
 
-.hf-login-bg { background: #f7f7f7; min-height: calc(100vh - 52px); display: flex; align-items: center; justify-content: center; }
-.hf-login-card { width: 100%; max-width: 360px; }
-
 .hf-card { border: 1px solid #e3e3e3; border-radius: 8px; box-shadow: none; }
 .hf-title { font-weight: 600; font-size: 1.45rem; margin-bottom: .2rem; }
 .hf-sub { color: #6b6b6b; font-size: .82rem; margin-bottom: 1rem; }

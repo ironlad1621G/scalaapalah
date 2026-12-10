@@ -5,7 +5,6 @@ package harvestflow.model
  * AppState BARU lewat copy; state lama tidak pernah diubah.
  */
 case class AppState(
-    pengguna: Option[Akun],
     langkah: Int,                 // 1 Mulai, 2 Baca & bersihkan, 3 Grade & seleksi, 4 Berat & pengiriman, 5 Laporan
     panen: List[Panen],
     pesanan: List[Pesanan],
@@ -30,10 +29,6 @@ object AppState:
   val jumlahLangkah = 5
 
   // Semua fungsi di bawah murni: AppState masuk, AppState baru keluar.
-
-  def login(s: AppState, akun: Akun): AppState = s.copy(pengguna = Some(akun), langkah = 1)
-
-  def keluar(s: AppState): AppState = s.copy(pengguna = None)
 
   def keLangkah(s: AppState, n: Int): AppState =
     s.copy(langkah = math.max(1, math.min(jumlahLangkah, n)))

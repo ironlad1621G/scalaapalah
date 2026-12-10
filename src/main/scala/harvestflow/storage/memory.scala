@@ -8,11 +8,6 @@ import harvestflow.model.*
 // database: semua data hilang saat halaman ditutup.
 // ============================================================
 
-val daftarAkun: List[Akun] = List(
-  Akun("admin", "admin123", "Admin Gudang"),
-  Akun("petani", "panen2026", "Petani")
-)
-
 val daftarLahan: List[String] = List("Petak A", "Petak B", "Petak C", "Petak D", "Petak E")
 
 val dataContoh: List[Panen] = List(
@@ -36,7 +31,7 @@ val biayaTripDefault: Double = 150000.0
 /** State saat aplikasi pertama dibuka. */
 val stateAwal: AppState =
   AppState(
-    pengguna = None, langkah = 1,
+    langkah = 1,
     panen = dataContoh, pesanan = pesananContoh,
     skemaHarga = "Normal", filterKomoditas = "Semua",
     kapasitasTruk = kapasitasDefault, biayaPerTrip = biayaTripDefault

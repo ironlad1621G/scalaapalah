@@ -1,8 +1,7 @@
 package harvestflow
 
 import harvestflow.model.*
-import harvestflow.storage.{daftarAkun, stateAwal}
-import harvestflow.logic.auth.masuk
+import harvestflow.storage.stateAwal
 import harvestflow.logic.panen.*
 import harvestflow.logic.grading.*
 import harvestflow.logic.stok.*
@@ -11,12 +10,6 @@ import harvestflow.logic.format.*
 
 // Pengujian fungsi murni. Jalankan dengan: sbt test
 class LogicTest extends munit.FunSuite:
-
-  test("masuk menerima akun benar dan menolak yang salah") {
-    assert(masuk("admin", "admin123", daftarAkun).isRight)
-    assert(masuk("admin", "salah", daftarAkun).isLeft)
-    assert(masuk("", "", daftarAkun).isLeft)
-  }
 
   test("identifikasiKomoditas membersihkan dan mengenali kode") {
     assertEquals(identifikasiKomoditas(" pdi "), "Padi")

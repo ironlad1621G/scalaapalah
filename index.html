@@ -16,42 +16,21 @@
     <span class="hf-brand">HarvestFlow</span>
     <span class="hf-divider"></span>
     <span class="hf-tagline d-none d-md-inline">Sistem Manajemen Distribusi, Grading, dan Estimasi Kebutuhan Pengiriman</span>
-    <span id="info-pengguna" class="ms-auto small"></span>
   </div>
 </header>
 
-<section id="layar-login" class="hf-login-bg">
-  <div class="card hf-card hf-login-card">
-    <div class="card-body p-4">
-      <h4 class="fw-bold mb-1">Masuk</h4>
-      <p class="hf-muted small mb-3">Masuk untuk mengelola distribusi, grading, dan estimasi kebutuhan pengiriman.</p>
-      <form id="form-login" autocomplete="off">
-        <label class="hf-label" for="input-username">Username *</label>
-        <input id="input-username" class="form-control mb-3" placeholder="Masukkan username">
-        <label class="hf-label" for="input-password">Password *</label>
-        <div class="input-group mb-3">
-          <input id="input-password" type="password" class="form-control" placeholder="Masukkan password">
-          <button id="btn-lihat-password" class="btn btn-outline-secondary" type="button" title="Tampilkan password">&#128065;</button>
-        </div>
-        <button class="btn btn-dark w-100" type="submit">Masuk</button>
-      </form>
-      <div id="pesan-login" class="mt-2"></div>
-      <p class="hf-muted small mt-3 mb-0">Akun demo: <code>admin</code> / <code>admin123</code></p>
-    </div>
-  </div>
-</section>
+<div id="peringatan-js" class="alert alert-warning m-3 small">
+  <strong>main.js belum dimuat.</strong> Jalankan <code>sbt fastLinkJS</code> di folder yang sama dengan file index.html ini,
+  lalu refresh halaman. File yang dicari: <code>target/scala-3.3.7/harvestflow-fastopt/main.js</code>
+</div>
 
-<section id="layar-app" class="hf-wrap py-4 d-none">
+<section id="layar-app" class="hf-wrap py-4">
   <div id="langkah-1" class="hf-langkah">
-    <h3 class="hf-title">Selamat datang di HarvestFlow</h3>
-    <p class="hf-sub">Ikuti sembilan tahap pengolahan data panen dari membaca data hingga menampilkan laporan hasil panen.</p>
-    <h6 class="text-center fw-semibold mt-4 pb-2 border-bottom">9 tahap pengolahan panen</h6>
+    <h3 class="hf-title">9 tahap pengolahan panen</h3>
     <div id="sembilan-tahap" class="row g-2 mt-1"></div>
   </div>
 
   <div id="langkah-2" class="hf-langkah">
-    <h3 class="hf-title">Baca data panen &amp; bersihkan kode komoditas</h3>
-    <p class="hf-sub">HarvestFlow membaca data panen, membersihkan kode komoditas, lalu mengidentifikasi jenis komoditas.</p>
     <div class="card hf-card">
       <div class="card-body">
         <div class="d-flex justify-content-between align-items-baseline mb-2">
@@ -61,23 +40,21 @@
         <form id="form-panen" autocomplete="off">
           <div class="row g-2">
             <div class="col-md-6">
-              <label class="hf-label" for="input-tanggal">Tanggal panen *</label>
+              <label class="hf-label" for="input-tanggal">Tanggal panen</label>
               <input id="input-tanggal" type="date" class="form-control form-control-sm">
             </div>
             <div class="col-md-6">
-              <label class="hf-label" for="input-lahan">Lahan *</label>
+              <label class="hf-label" for="input-lahan">Lahan</label>
               <select id="input-lahan" class="form-select form-select-sm"></select>
             </div>
             <div class="col-md-6">
-              <label class="hf-label" for="input-kode">Kode komoditas *</label>
+              <label class="hf-label" for="input-kode">Kode komoditas</label>
               <input id="input-kode" list="daftar-kode" class="form-control form-control-sm" placeholder="&quot; pdi &quot;">
               <datalist id="daftar-kode"></datalist>
-              <div class="hf-muted hf-xs mt-1">* Wajib diisi</div>
             </div>
             <div class="col-md-6">
-              <label class="hf-label" for="input-berat">Berat panen (kg) *</label>
+              <label class="hf-label" for="input-berat">Berat panen (kg)</label>
               <input id="input-berat" type="number" min="1" class="form-control form-control-sm" placeholder="1200">
-              <div class="hf-muted hf-xs mt-1">Masukkan angka lebih dari 0.</div>
             </div>
           </div>
           <div class="d-flex justify-content-between align-items-center mt-2">
@@ -167,6 +144,7 @@
     </div>
   </div>
 
+  <!-- e. LAPORAN HASIL AKHIR -->
   <div id="langkah-5" class="hf-langkah">
     <h3 class="hf-title">Selesai! Laporan hasil panen siap dibaca</h3>
     <p class="hf-sub">Lihat hasil pengolahan dari pembacaan data hingga estimasi pengiriman.</p>
