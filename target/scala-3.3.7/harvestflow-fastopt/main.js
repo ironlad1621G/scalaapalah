@@ -3480,12 +3480,12 @@ $c_Lharvestflow_ui_Dom$.prototype.tabel__sci_List__sci_List__T__T = (function(ke
       var this$6 = h$4;
     }
     var tb = $f_sc_IterableOnceOps__mkString__T__T__T__T(this$6, "", "", "");
-    var x = (((("<div class=\"hf-table-wrap table-responsive\"><table class=\"table hf-table align-middle\">\n         |<thead><tr>" + th) + "</tr></thead><tbody>") + tb) + "</tbody></table></div>");
+    var x = (((("<div class=\"hf-table-wrap table-responsive\"><table class=\"table hf-table align-middle\">\r\n         |<thead><tr>" + th) + "</tr></thead><tbody>") + tb) + "</tbody></table></div>");
     return $m_sc_StringOps$().stripMargin$extension__T__C__T(x, 124);
   }
 });
 $c_Lharvestflow_ui_Dom$.prototype.kartuStat__T__T__T__T__T = (function(judul, angka, ket, kolom) {
-  var x = (((((((("<div class=\"" + kolom) + "\"><div class=\"hf-stat\"><div class=\"judul\">") + judul) + "</div>\n       |<div class=\"angka\">") + angka) + "</div><div class=\"ket\">") + ket) + "</div></div></div>");
+  var x = (((((((("<div class=\"" + kolom) + "\"><div class=\"hf-stat\"><div class=\"judul\">") + judul) + "</div>\r\n       |<div class=\"angka\">") + angka) + "</div><div class=\"ket\">") + ket) + "</div></div></div>");
   return $m_sc_StringOps$().stripMargin$extension__T__C__T(x, 124);
 });
 $c_Lharvestflow_ui_Dom$.prototype.alert__s_util_Either__T = (function(hasil) {
@@ -3604,7 +3604,7 @@ $c_Lharvestflow_ui_LaporanView$.prototype.isiLaporan__Lharvestflow_model_HasilPr
   }
   var this$7 = $n($as_sc_IterableOnceOps($f_sc_SeqOps__distinct__O(this$6)));
   var kode = $f_sc_IterableOnceOps__mkString__T__T__T__T(this$7, "", ", ", "");
-  var x$2 = (((((((((((((((("<div class=\"d-flex gap-3 align-items-start mb-3\">\n         |  <span class=\"hf-h-circle\">H</span>\n         |  <div><div class=\"fw-semibold\">Laporan hasil panen</div>\n         |  <div class=\"hf-muted hf-xs\">Estimasi: " + $n(p).Lharvestflow_model_RencanaPengiriman__f_jumlahTrip) + " pengiriman &bull; Kapasitas truk: ") + String($n($m_Lharvestflow_logic_format_formatRupiah$package$().Lharvestflow_logic_format_formatRupiah$package$__f_formatKg).apply__O__O($n(p).Lharvestflow_model_RencanaPengiriman__f_kapasitasTruk))) + ". ") + perhitungan) + "</div></div>\n         |</div>\n         |<div class=\"hf-box mb-3\">Input: ") + $n(r).Lharvestflow_model_Ringkasan__f_jumlahCatatan) + " catatan &bull; ") + String($n($m_Lharvestflow_logic_format_formatRupiah$package$().Lharvestflow_logic_format_formatRupiah$package$__f_formatKg).apply__O__O($n(r).Lharvestflow_model_Ringkasan__f_totalPanenKg))) + " &bull; ") + $m_Lharvestflow_ui_Dom$().esc__T__T(kode)) + " &bull; ") + $p_Lharvestflow_ui_LaporanView$__rentangTanggal__sci_List__T(this, $n(h).Lharvestflow_model_HasilProses__f_laporanPanen)) + " &bull; Skema harga ") + $m_Lharvestflow_ui_Dom$().esc__T__T(skema)) + "</div>");
+  var x$2 = (((((((((((((((("<div class=\"d-flex gap-3 align-items-start mb-3\">\r\n         |  <span class=\"hf-h-circle\">H</span>\r\n         |  <div><div class=\"fw-semibold\">Laporan hasil panen</div>\r\n         |  <div class=\"hf-muted hf-xs\">Estimasi: " + $n(p).Lharvestflow_model_RencanaPengiriman__f_jumlahTrip) + " pengiriman &bull; Kapasitas truk: ") + String($n($m_Lharvestflow_logic_format_formatRupiah$package$().Lharvestflow_logic_format_formatRupiah$package$__f_formatKg).apply__O__O($n(p).Lharvestflow_model_RencanaPengiriman__f_kapasitasTruk))) + ". ") + perhitungan) + "</div></div>\r\n         |</div>\r\n         |<div class=\"hf-box mb-3\">Input: ") + $n(r).Lharvestflow_model_Ringkasan__f_jumlahCatatan) + " catatan &bull; ") + String($n($m_Lharvestflow_logic_format_formatRupiah$package$().Lharvestflow_logic_format_formatRupiah$package$__f_formatKg).apply__O__O($n(r).Lharvestflow_model_Ringkasan__f_totalPanenKg))) + " &bull; ") + $m_Lharvestflow_ui_Dom$().esc__T__T(kode)) + " &bull; ") + $p_Lharvestflow_ui_LaporanView$__rentangTanggal__sci_List__T(this, $n(h).Lharvestflow_model_HasilProses__f_laporanPanen)) + " &bull; Skema harga ") + $m_Lharvestflow_ui_Dom$().esc__T__T(skema)) + "</div>");
   var kepala = $m_sc_StringOps$().stripMargin$extension__T__C__T(x$2, 124);
   var $x_9 = $m_Lharvestflow_ui_Dom$().kartuStat__T__T__T__T__T("Catatan layak jual", (($n(r).Lharvestflow_model_Ringkasan__f_jumlahLayak + " dari ") + $n(r).Lharvestflow_model_Ringkasan__f_jumlahCatatan), "Seleksi grade A/B", "col-md-4");
   var $x_8 = $m_Lharvestflow_ui_Dom$();

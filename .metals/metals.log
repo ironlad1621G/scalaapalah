@@ -1,11 +1,13 @@
-2026.12.13 20:41:53 INFO  Started: Metals version 1.6.9 in folders '/home/molis/scala-ubuntu/scalaapalah-updated/scalaapalah' for client Visual Studio Code 1.150.0.
-2026.12.13 20:41:53 INFO  Memory monitor started
-Dec 13, 2026 8:41:53 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+2026.12.13 23:24:35 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\L\OneDrive\Dokumen\IF Fasilkom\Ngoding\Gama\scalaapalah' for client Visual Studio Code 1.150.0.
+2026.12.13 23:24:35 INFO  Memory monitor started
+Des 13, 2026 11:24:36 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 INFO: Unsupported notification method: $/setTrace
-Dec 13, 2026 8:41:53 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+Des 13, 2026 11:24:37 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 INFO: Unsupported notification method: $/setTrace
-2026.12.13 20:41:54 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-Dec 13, 2026 8:41:54 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+2026.12.13 23:24:37 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+Des 13, 2026 11:24:38 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 INFO: Unsupported notification method: $/setTrace
-Dec 13, 2026 8:41:55 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+Des 13, 2026 11:26:13 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Des 13, 2026 11:26:15 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 INFO: Unsupported notification method: $/setTrace
