@@ -1,6 +1,6 @@
 package harvestflow.logic.panen
 
-import harvestflow.model.Panen
+import harvestflow.model.{Komoditas, Panen}
 
 /** Pure function: "2026-06-10" -> Some((2026, 6, 10)). */
 def parseTanggal(iso: String): Option[(Int, Int, Int)] =
@@ -22,12 +22,12 @@ def kodeBatch(kode: String, tanggal: String, nomor: Int): String =
  * Pure function: memvalidasi isi form lalu membentuk Panen baru.
  * Left = pesan galat untuk ditampilkan UI, Right = data yang valid.
  */
-def buatPanen(tanggal: String, lahan: String, kode: String, beratTeks: String, dataLama: List[Panen]): Either[String, Panen] =
+def buatPanen(tanggal: String, lahan: String, kode: String, beratTeks: String, dataLama: List[Panen], daftar: List[Komoditas]): Either[String, Panen] =
   for
     _     <- parseTanggal(tanggal).toRight("Tanggal panen wajib diisi")
     lhn   <- Option(lahan.trim).filter(_.nonEmpty).toRight("Pilih lahan")
-    _     <- Option(kodeBersih(kode)).filter(k => k.length == 3 && k.forall(_.isLetter))
-               .toRight("Kode komoditas harus 3 huruf, mis. PDI, JGG, CBE")
+    _     <- Option(kodeBersih(kode)).filter(k => daftar.exists(_.kode == k))
+               .toRight("Pilih kode komoditas yang sudah tercatat")
     berat <- beratTeks.trim.toIntOption.filter(_ > 0).toRight("Berat panen harus angka lebih dari 0")
   yield
     val idBaru = dataLama.map(_.id).maxOption.getOrElse(0) + 1

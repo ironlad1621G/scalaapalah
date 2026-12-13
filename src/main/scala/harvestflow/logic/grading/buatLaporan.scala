@@ -1,15 +1,16 @@
 package harvestflow.logic.grading
 
-import harvestflow.model.{LaporanPanen, Panen}
+import harvestflow.model.{Komoditas, LaporanPanen, Panen}
 import harvestflow.logic.panen.{identifikasiKomoditas, kodeBatch, kodeBersih}
 
 /**
  * Higher-Order Function buatan sendiri: menerima aturanNilai (sebuah fungsi)
  * sebagai parameter, sehingga skema harga bisa diganti tanpa mengubah fungsi ini.
  */
-def buatLaporan(data: List[Panen], aturanNilai: AturanNilai): List[LaporanPanen] =
+def buatLaporan(data: List[Panen], aturanNilai: AturanNilai, daftar: List[Komoditas]): List[LaporanPanen] =
+  val namaDari = identifikasiKomoditas(daftar)
   data.map { panen =>
-    val komoditas = identifikasiKomoditas(panen.kode)
+    val komoditas = namaDari(panen.kode)
     val grade     = tentukanGrade(panen.beratKg)
     LaporanPanen(
       kodeBatch(panen.kode, panen.tanggal, panen.id), panen.tanggal, panen.lahan,

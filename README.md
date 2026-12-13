@@ -26,7 +26,7 @@ Lalu buka `index.html` di browser. Login dengan akun demo `admin` / `admin123`.
 Login, lalu wizard 5 langkah yang tampil bergiliran, dengan stepper dan tombol Kembali/Lanjut:
 
 1. **Mulai**: halaman awal, 9 tahap pengolahan panen.
-2. **Baca & bersihkan**: form tanggal, lahan, kode komoditas, berat; pratinjau `" pdi " -> PDI`.
+2. **Baca & bersihkan**: form tanggal, lahan, kode komoditas (dropdown), berat; di sebelah kanannya daftar kode komoditas tercatat (kotak yang bisa di-scroll); di bawah form ada form tambah jenis komoditas (kode dibersihkan `" pdi " -> PDI`); pratinjau data panen.
 3. **Grade & seleksi**: grade, harga/kg, nilai jual, layak jual; filter komoditas, skema harga, ringkasan seleksi.
 4. **Berat & pengiriman**: total berat layak jual dan estimasi trip; plus Pesanan & alokasi stok (FIFO).
 5. **Laporan**: kartu ringkasan, rincian grade, pesanan, biaya angkut, dan keuntungan. "Masukan Data Baru" mengosongkan data.
@@ -39,7 +39,7 @@ harvestflow/
   src/main/scala/harvestflow/
     Main.scala                     menyimpan state, memasang view, render ulang
     logic/
-      panen/      bersihkanKode, ambilKodeKomoditas, namaKomoditas, identifikasiKomoditas, buatPanen
+      panen/      bersihkanKode, ambilKodeKomoditas, namaKomoditas, identifikasiKomoditas, buatPanen, buatKomoditas
       grading/    tentukanGrade, bonusGrade, hitungNilai, buatLaporan
       stok/       validasiPesanan, alokasikanStok
       pengiriman/ totalBerat, hitungPengiriman, jejakSisa, hitungBiaya, hitungLaporan
@@ -81,9 +81,9 @@ Seluruh alur dijalankan oleh `prosesSemua(state)` (logic/pengiriman/hitungLapora
 
 ## Aturan bisnis
 
-- Kode komoditas 3 huruf (PDI = Padi, JGG = Jagung, CBE = Cabai). Kode lain dicatat sebagai "Lainnya" dan tidak layak jual.
+- Kode komoditas 3 huruf (awal: PDI = Padi, JGG = Jagung, CBE = Cabai); jenis baru ditambah lewat form di langkah 2, dan kode panen dipilih dari dropdown komoditas tercatat.
 - Kode batch `KOM-TAHUN-NOMOR` dibentuk otomatis dari kode, tahun tanggal panen, dan nomor catatan.
 - Grade: A ≥ 800 kg (harga +10%), B ≥ 400 kg, C < 400 kg (−10%, tidak layak jual).
-- Harga dasar per kg: Padi Rp6.500, Jagung Rp5.000, Cabai Rp40.000.
+- Harga dasar per kg: Padi Rp6.500, Jagung Rp5.000, Cabai Rp40.000; komoditas yang ditambahkan sendiri memakai harga dasar Rp3.000.
 - Kapasitas truk default 500 kg, biaya default Rp150.000 per trip.
 - Keuntungan per pesanan = nilai jual − biaya angkut.

@@ -34,7 +34,7 @@ def buatRingkasan(
  * Fungsi murni: state yang sama selalu menghasilkan laporan yang sama.
  */
 def prosesSemua(s: AppState): HasilProses =
-  val laporanPanen         = buatLaporan(s.panen, aturanDariNama(s.skemaHarga))
+  val laporanPanen         = buatLaporan(s.panen, aturanDariNama(s.skemaHarga), s.komoditas)
   val stok                 = stokLayak(laporanPanen)
   val (hasilPesanan, sisa) = alokasikanStok(stok, s.pesanan)
   val laporanPesanan       = hasilPesanan.map(h => hitungLaporan(h, s.kapasitasTruk, s.biayaPerTrip))

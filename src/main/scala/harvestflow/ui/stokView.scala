@@ -4,7 +4,6 @@ import org.scalajs.dom.html
 import harvestflow.model.*
 import harvestflow.logic.stok.{stokPerKomoditas, validasiPesanan}
 import harvestflow.logic.pengiriman.{bacaBiaya, bacaKapasitas}
-import harvestflow.logic.panen.daftarKomoditas
 import harvestflow.logic.format.{formatKg, formatRupiah, formatTanggal, kelompokkanRibuan}
 import Dom.*
 
@@ -14,15 +13,13 @@ import Dom.*
 object StokView:
 
   def pasang(ubah: Ubah, ambil: () => AppState): Unit =
-    setHtml("input-komoditas", opsi(daftarKomoditas.map(k => (k, k))))
-
     el[html.Form]("form-estimasi").onsubmit = e =>
       e.preventDefault()
       ubah(AppState.aturPengiriman(_, bacaKapasitas(nilai("input-kapasitas")), bacaBiaya(nilai("input-biaya"))))
 
     el[html.Form]("form-pesanan").onsubmit = e =>
       e.preventDefault()
-      validasiPesanan(nilai("input-pembeli"), nilai("input-komoditas"), nilai("input-jumlah"), ambil().pesanan) match
+      validasiPesanan(nilai("input-pembeli"), nilai("input-komoditas"), nilai("input-jumlah"), ambil().pesanan, ambil().komoditas) match
         case Right(p) =>
           ubah(AppState.tambahPesanan(_, p))
           kosongkan("input-pembeli", "input-jumlah")
@@ -32,6 +29,10 @@ object StokView:
     padaAksi("hapus-pesanan")(b => angkaAttr(b, "data-id").foreach(id => ubah(AppState.hapusPesanan(_, id))))
 
   def render(s: AppState, h: HasilProses): Unit =
+    // dropdown komoditas pesanan mengikuti daftar komoditas yang tercatat; pilihan saat ini dipertahankan
+    val dipilih = nilai("input-komoditas")
+    setHtml("input-komoditas", opsi(s.komoditas.map(k => (k.nama, k.nama))))
+    if dipilih.nonEmpty then isi("input-komoditas", dipilih)
     el[html.Input]("input-kapasitas").placeholder = s"Kapasitas: ${s.kapasitasTruk} kg"
     el[html.Input]("input-biaya").placeholder = s"Biaya/trip: ${s.biayaPerTrip.toLong}"
     setHtml("ringkas-perhitungan", ringkasPerhitungan(h.stokLayak))

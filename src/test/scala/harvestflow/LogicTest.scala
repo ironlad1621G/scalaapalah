@@ -11,10 +11,22 @@ import harvestflow.logic.format.*
 // Pengujian fungsi murni. Jalankan dengan: sbt test
 class LogicTest extends munit.FunSuite:
 
+  private val daftar = List(Komoditas("PDI", "Padi"), Komoditas("JGG", "Jagung"), Komoditas("CBE", "Cabai"))
+
   test("identifikasiKomoditas membersihkan dan mengenali kode") {
-    assertEquals(identifikasiKomoditas(" pdi "), "Padi")
-    assertEquals(identifikasiKomoditasAndThen("xyz"), "Lainnya")
+    assertEquals(identifikasiKomoditas(daftar)(" pdi "), "Padi")
+    assertEquals(identifikasiKomoditasAndThen(daftar)("xyz"), "Lainnya")
     assertEquals(kodeBersih(" pDi "), "PDI")
+  }
+
+  test("buatKomoditas membersihkan kode dan menolak data tidak valid") {
+    assertEquals(buatKomoditas(" kdl ", " Kedelai ", daftar), Right(Komoditas("KDL", "Kedelai")))
+    assert(buatKomoditas("k1", "Kedelai", daftar).isLeft)         // kode bukan 3 huruf
+    assert(buatKomoditas("kdl", "  ", daftar).isLeft)             // nama kosong
+    assert(buatKomoditas("pdi", "Padi Baru", daftar).isLeft)      // kode sudah ada
+    assert(buatKomoditas("kdl", "padi", daftar).isLeft)           // nama sudah ada
+    assert(buatKomoditas("kdl", "Lainnya", daftar).isLeft)        // nama dicadangkan sistem
+    assertEquals(identifikasiKomoditas(daftar :+ Komoditas("KDL", "Kedelai"))("kdl"), "Kedelai")
   }
 
   test("kodeBatch dan format tanggal") {
@@ -23,11 +35,12 @@ class LogicTest extends munit.FunSuite:
   }
 
   test("buatPanen memvalidasi input") {
-    assert(buatPanen("", "Petak A", "pdi", "10", Nil).isLeft)
-    assert(buatPanen("2026-06-10", "Petak A", "p1", "10", Nil).isLeft)
-    assert(buatPanen("2026-06-10", "Petak A", "pdi", "-5", Nil).isLeft)
+    assert(buatPanen("", "Petak A", "pdi", "10", Nil, daftar).isLeft)
+    assert(buatPanen("2026-06-10", "Petak A", "p1", "10", Nil, daftar).isLeft)
+    assert(buatPanen("2026-06-10", "Petak A", "xyz", "10", Nil, daftar).isLeft)   // kode belum tercatat
+    assert(buatPanen("2026-06-10", "Petak A", "pdi", "-5", Nil, daftar).isLeft)
     assertEquals(
-      buatPanen("2026-06-10", "Petak A", " pdi ", "10", List(Panen(4, "2026-06-01", "Petak B", "jgg", 5))),
+      buatPanen("2026-06-10", "Petak A", " pdi ", "10", List(Panen(4, "2026-06-01", "Petak B", "jgg", 5)), daftar),
       Right(Panen(5, "2026-06-10", "Petak A", " pdi ", 10))
     )
   }
@@ -39,8 +52,9 @@ class LogicTest extends munit.FunSuite:
   }
 
   test("validasiPesanan") {
-    assert(validasiPesanan("", "Padi", "10", Nil).isLeft)
-    assertEquals(validasiPesanan(" Toko ", "Padi", "10", Nil), Right(Pesanan(1, "Toko", "Padi", 10)))
+    assert(validasiPesanan("", "Padi", "10", Nil, daftar).isLeft)
+    assert(validasiPesanan("Toko", "Kedelai", "10", Nil, daftar).isLeft)
+    assertEquals(validasiPesanan(" Toko ", "Padi", "10", Nil, daftar), Right(Pesanan(1, "Toko", "Padi", 10)))
   }
 
   test("alokasiFIFO mengambil dari batch terlama dan mengurangi stok") {

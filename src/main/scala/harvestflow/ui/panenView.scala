@@ -7,7 +7,7 @@ import harvestflow.logic.panen.*
 import harvestflow.logic.grading.{layakJual, saringKomoditas, skemaHarga}
 import harvestflow.logic.stok.stokLayak
 import harvestflow.logic.format.{formatKg, formatRupiah, formatTanggal}
-import harvestflow.storage.{daftarLahan, dataContoh, pesananContoh}
+import harvestflow.storage.daftarLahan
 import Dom.*
 
 // ============================================================
@@ -19,27 +19,34 @@ object PanenView:
 
   def pasang(ubah: Ubah, ambil: () => AppState): Unit =
     setHtml("input-lahan", opsi(daftarLahan.map(l => (l, l))))
-    setHtml("daftar-kode", daftarKode.map { case (k, n) => s"""<option value="$k">$n</option>""" }.mkString)
-    setHtml("select-filter", opsi(("Semua", "Semua komoditas") :: daftarKomoditas.map(k => (k, k)) ++ List(("Lainnya", "Lainnya"))))
     setHtml("select-skema", opsi(skemaHarga.map(s => (s._1, s"Harga: ${s._1}"))))
     isi("input-tanggal", new js.Date().toISOString().take(10))
 
     // c. Input panen
     el[html.Form]("form-panen").onsubmit = e =>
       e.preventDefault()
-      buatPanen(nilai("input-tanggal"), nilai("input-lahan"), nilai("input-kode"), nilai("input-berat"), ambil().panen) match
+      buatPanen(nilai("input-tanggal"), nilai("input-lahan"), nilai("input-kode"), nilai("input-berat"), ambil().panen, ambil().komoditas) match
         case Right(p) =>
           ubah(AppState.tambahPanen(_, p))
-          kosongkan("input-kode", "input-berat")
+          kosongkan("input-berat")   // kode komoditas dibiarkan terpilih agar input berulang lebih cepat
           setHtml("pesan-panen", alert(Right(
-            s"\"${p.kode}\" dibersihkan menjadi ${kodeBersih(p.kode)} (${identifikasiKomoditas(p.kode)}), ${p.beratKg} kg ditambahkan"
+            s"${identifikasiKomoditas(ambil().komoditas)(p.kode)} (${kodeBersih(p.kode)}), ${p.beratKg} kg ditambahkan"
           )))
         case Left(galat) => setHtml("pesan-panen", alert(Left(galat)))
 
-    el[html.Anchor]("btn-muat-contoh").onclick = e =>
+    // Tambah jenis komoditas (kode dibersihkan dengan logika yang sama seperti input kode panen)
+    el[html.Form]("form-komoditas").onsubmit = e =>
       e.preventDefault()
-      setHtml("pesan-panen", "")
-      ubah(AppState.gantiData(_, dataContoh, pesananContoh))
+      val kodeMentah = nilai("input-kode-baru")
+      buatKomoditas(kodeMentah, nilai("input-nama-komoditas"), ambil().komoditas) match
+        case Right(k) =>
+          ubah(AppState.tambahKomoditas(_, k))
+          kosongkan("input-kode-baru", "input-nama-komoditas")
+          isi("input-kode", k.kode)   // langsung terpilih di dropdown input panen
+          setHtml("pesan-komoditas", alert(Right(
+            s"\"$kodeMentah\" dibersihkan menjadi ${k.kode}, jenis komoditas ${k.nama} ditambahkan"
+          )))
+        case Left(galat) => setHtml("pesan-komoditas", alert(Left(galat)))
 
     padaAksi("hapus-panen")(b => angkaAttr(b, "data-id").foreach(id => ubah(AppState.hapusPanen(_, id))))
 
@@ -53,7 +60,15 @@ object PanenView:
   // ---------------- render ----------------
 
   def render(s: AppState, h: HasilProses): Unit =
-    setHtml("tabel-panen", tabelPanen(s.panen))
+    // dropdown kode komoditas & daftar komoditas tercatat; pilihan saat ini dipertahankan
+    val kodeDipilih = nilai("input-kode")
+    setHtml("input-kode", opsi(("", "Pilih kode komoditas") :: s.komoditas.map(k => (k.kode, s"${k.kode} - ${k.nama}"))))
+    isi("input-kode", kodeDipilih)
+    setHtml("daftar-komoditas", daftarKomoditasHtml(s.komoditas))
+    setHtml("jumlah-komoditas", s"${s.komoditas.length} jenis")
+    setHtml("select-filter", opsi(("Semua", "Semua komoditas") :: s.komoditas.map(k => (k.nama, k.nama))))
+
+    setHtml("tabel-panen", tabelPanen(s.panen, s.komoditas))
     setHtml("jumlah-panen", s"${s.panen.length} catatan")
 
     val tampilGrading = saringKomoditas(h.laporanPanen, s.filterKomoditas)
@@ -63,7 +78,16 @@ object PanenView:
     setHtml("tabel-grading", tabelGrading(tampilGrading))
     setHtml("ringkasan-seleksi", ringkasanSeleksi(tampilGrading, stokLayak(tampilGrading)))
 
-  def tabelPanen(panen: List[Panen]): String =
+  /** Daftar kode komoditas tercatat, mis. [PDI] = Padi. Kotaknya bisa di-scroll lewat CSS. */
+  def daftarKomoditasHtml(daftar: List[Komoditas]): String =
+    if daftar.isEmpty then """<p class="hf-muted fst-italic small mb-0">Belum ada komoditas tercatat.</p>"""
+    else
+      daftar.map { k =>
+        s"""<div class="hf-kode-item"><span class="hf-kode">${esc(k.kode)}</span><span class="hf-muted">=</span><span>${esc(k.nama)}</span></div>"""
+      }.mkString
+
+  def tabelPanen(panen: List[Panen], daftar: List[Komoditas]): String =
+    val namaDari = identifikasiKomoditas(daftar)
     tabel(
       List("Tanggal panen", "Lahan", "Kode komoditas", "Jenis komoditas", "Berat panen", ""),
       panen.map { p =>
@@ -71,12 +95,12 @@ object PanenView:
           formatTanggal(p.tanggal),
           esc(p.lahan),
           s"""&quot;${esc(p.kode)}&quot; &rarr; ${esc(kodeBersih(p.kode))}""",
-          esc(identifikasiKomoditas(p.kode)),
+          esc(namaDari(p.kode)),
           formatKg(p.beratKg),
           tombol("Hapus", "hapus-panen", "id" -> p.id.toString)
         )
       },
-      "Belum ada catatan panen. Isi form di atas atau klik MUAT CONTOH."
+      "Belum ada catatan panen. Isi form di atas."
     )
 
   private def pillLayak(l: LaporanPanen): String =

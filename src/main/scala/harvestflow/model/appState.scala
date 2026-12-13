@@ -8,6 +8,7 @@ case class AppState(
     langkah: Int,                 // 1 Mulai, 2 Baca & bersihkan, 3 Grade & seleksi, 4 Berat & pengiriman, 5 Laporan
     panen: List[Panen],
     pesanan: List[Pesanan],
+    komoditas: List[Komoditas],   // daftar kode & nama komoditas yang tercatat
     skemaHarga: String,
     filterKomoditas: String,
     kapasitasTruk: Int,
@@ -34,6 +35,8 @@ object AppState:
     s.copy(langkah = math.max(1, math.min(jumlahLangkah, n)))
 
   def tambahPanen(s: AppState, p: Panen): AppState = s.copy(panen = s.panen :+ p)
+
+  def tambahKomoditas(s: AppState, k: Komoditas): AppState = s.copy(komoditas = s.komoditas :+ k)
 
   def hapusPanen(s: AppState, id: Int): AppState = s.copy(panen = s.panen.filterNot(_.id == id))
 

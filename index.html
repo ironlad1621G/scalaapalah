@@ -35,36 +35,69 @@
   <div id="langkah-2" class="hf-langkah">
     <div class="card hf-card">
       <div class="card-body">
-        <div class="d-flex justify-content-between align-items-baseline mb-2">
+        <div class="mb-2">
           <h6 class="fw-semibold mb-0">Baca &amp; bersihkan data panen</h6>
-          <span class="hf-muted hf-xs">SIMULASI &bull; <a href="#" id="btn-muat-contoh" class="hf-link">MUAT CONTOH</a></span>
         </div>
-        <form id="form-panen" autocomplete="off">
-          <div class="row g-2">
-            <div class="col-md-6">
-              <label class="hf-label" for="input-tanggal">Tanggal panen</label>
-              <input id="input-tanggal" type="date" class="form-control form-control-sm">
-            </div>
-            <div class="col-md-6">
-              <label class="hf-label" for="input-lahan">Lahan</label>
-              <select id="input-lahan" class="form-select form-select-sm"></select>
-            </div>
-            <div class="col-md-6">
-              <label class="hf-label" for="input-kode">Kode komoditas</label>
-              <input id="input-kode" list="daftar-kode" class="form-control form-control-sm" placeholder="&quot; pdi &quot;">
-              <datalist id="daftar-kode"></datalist>
-            </div>
-            <div class="col-md-6">
-              <label class="hf-label" for="input-berat">Berat panen (kg)</label>
-              <input id="input-berat" type="number" min="1" class="form-control form-control-sm" placeholder="1200">
+        <div class="row g-3">
+          <div class="col-md-8">
+            <div class="hf-panel">
+              <form id="form-panen" autocomplete="off">
+                <div class="row g-2">
+                  <div class="col-md-6">
+                    <label class="hf-label" for="input-tanggal">Tanggal panen</label>
+                    <input id="input-tanggal" type="date" class="form-control form-control-sm">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="hf-label" for="input-lahan">Lahan</label>
+                    <select id="input-lahan" class="form-select form-select-sm"></select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="hf-label" for="input-kode">Kode komoditas</label>
+                    <select id="input-kode" class="form-select form-select-sm"></select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="hf-label" for="input-berat">Berat panen (kg)</label>
+                    <input id="input-berat" type="number" min="1" class="form-control form-control-sm" placeholder="1200">
+                  </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <button class="btn btn-dark btn-sm px-3" type="submit">Input Panen</button>
+                </div>
+              </form>
+              <div id="pesan-panen" class="mt-2"></div>
+
+              <hr class="my-3">
+
+              <div class="fw-semibold small mb-2">Tambah jenis komoditas</div>
+              <form id="form-komoditas" class="row g-2 align-items-end" autocomplete="off">
+                <div class="col-md-4">
+                  <label class="hf-label" for="input-kode-baru">Kode komoditas</label>
+                  <input id="input-kode-baru" class="form-control form-control-sm" placeholder="&quot; pdi &quot;">
+                </div>
+                <div class="col-md-5">
+                  <label class="hf-label" for="input-nama-komoditas">Nama jenis komoditas</label>
+                  <input id="input-nama-komoditas" class="form-control form-control-sm" placeholder="Padi">
+                </div>
+                <div class="col-md-3">
+                  <button class="btn btn-dark btn-sm w-100" type="submit">Tambah</button>
+                </div>
+              </form>
+              <div id="pesan-komoditas" class="mt-2"></div>
             </div>
           </div>
-          <div class="d-flex justify-content-between align-items-center mt-2">
-            <span class="hf-muted hf-xs">Contoh: hapus spasi dan seragamkan huruf kode.</span>
-            <button class="btn btn-dark btn-sm px-3" type="submit">Input Panen</button>
+          <div class="col-md-4">
+            <!-- tinggi kotak ini mengikuti kotak form di kirinya; isinya di-scroll bila banyak -->
+            <div class="hf-kode-col">
+              <div class="hf-panel hf-kode-box">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <span class="fw-semibold small">Kode komoditas tercatat</span>
+                  <span id="jumlah-komoditas" class="hf-muted hf-xs"></span>
+                </div>
+                <div id="daftar-komoditas" class="hf-kode-list"></div>
+              </div>
+            </div>
           </div>
-        </form>
-        <div id="pesan-panen" class="mt-2"></div>
+        </div>
         <div class="d-flex justify-content-between align-items-baseline mt-3 mb-1">
           <span class="fw-semibold small">Pratinjau setelah dibersihkan &amp; diidentifikasi</span>
           <span id="jumlah-panen" class="hf-muted hf-xs"></span>

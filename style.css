@@ -44,3 +44,12 @@ body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; c
                align-items: center; justify-content: center; font-weight: 700; }
 .hf-rincian { font-size: .8rem; color: #555; margin-bottom: .25rem; }
 .btn-dark { background: #2b2b2b; border-color: #2b2b2b; }
+
+/* Panel form & daftar kode komoditas (langkah 2) */
+.hf-panel { border: 1px solid #e3e3e3; border-radius: 6px; padding: .9rem 1rem; background: #fff; }
+.hf-kode-col { position: relative; height: 100%; min-height: 260px; }   /* tinggi mengikuti kotak form di sebelahnya */
+.hf-kode-box { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.hf-kode-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; }      /* scroll bila isinya banyak */
+.hf-kode-item { display: flex; align-items: center; gap: .5rem; padding: .35rem 0; border-bottom: 1px solid #efefef; font-size: .8rem; }
+.hf-kode-item:last-child { border-bottom: 0; }
+.hf-kode { display: inline-block; min-width: 48px; text-align: center; background: #ececec; border-radius: 3px; padding: .05rem .4rem; font-weight: 600; }
