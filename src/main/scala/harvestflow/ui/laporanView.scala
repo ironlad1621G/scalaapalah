@@ -24,24 +24,19 @@ object LaporanView:
   def isiLaporan(h: HasilProses, skema: String): String =
     val r = h.ringkasan
     val p = r.pengirimanLayak
-    val perhitungan =
-      if p.kapasitasTruk > 0 && r.totalLayakKg > 0 then
-        s"Perhitungan: ${kelompokkanRibuan(r.totalLayakKg)} &divide; ${kelompokkanRibuan(p.kapasitasTruk)} = " +
-          s"${formatDesimal(r.totalLayakKg.toDouble / p.kapasitasTruk)}, dibulatkan ke atas."
-      else ""
     val kode = h.laporanPanen.map(l => s"${l.kodeKomoditas} = ${l.komoditas}").distinct.mkString(", ")
 
     val kepala =
       s"""<div class="d-flex gap-3 align-items-start mb-3">
          |  <span class="hf-h-circle">H</span>
          |  <div><div class="fw-semibold">Laporan hasil panen</div>
-         |  <div class="hf-muted hf-xs">Estimasi: ${p.jumlahTrip} pengiriman &bull; Kapasitas truk: ${formatKg(p.kapasitasTruk)}. $perhitungan</div></div>
+         |  <div class="hf-muted hf-xs">Estimasi: ${p.jumlahTrip} pengiriman &bull; Kapasitas truk: ${formatKg(p.kapasitasTruk)}.</div></div>
          |</div>
          |<div class="hf-box mb-3">Input: ${r.jumlahCatatan} catatan &bull; ${formatKg(r.totalPanenKg)} &bull; ${esc(kode)} &bull; ${rentangTanggal(h.laporanPanen)} &bull; Skema harga ${esc(skema)}</div>""".stripMargin
 
     val kartu =
       s"""<div class="row g-3 mb-3">""" +
-        kartuStat("Catatan layak jual", s"${r.jumlahLayak} dari ${r.jumlahCatatan}", "Seleksi grade A/B", "col-md-4") +
+        kartuStat("Catatan layak jual", s"${r.jumlahLayak} dari ${r.jumlahCatatan}", "", "col-md-4") +
         kartuStat("Berat layak jual", formatKg(r.totalLayakKg), h.stokLayak.map(l => formatKg(l.beratKg)).mkString(" + "), "col-md-4") +
         kartuStat("Nilai jual terpilih", formatRupiah(r.nilaiLayak), h.stokLayak.map(l => formatRupiah(l.nilaiJual)).mkString(" + "), "col-md-4") +
         "</div>"

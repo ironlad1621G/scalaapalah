@@ -31,9 +31,7 @@ object Main:
     pasangNavigasi()
     render()
 
-  // ---------- wizard 5 langkah ----------
-
-  private val namaLangkah = List("Mulai", "Baca & bersihkan", "Grade & seleksi", "Berat & pengiriman", "Laporan")
+  private val namaLangkah = List("Mulai", "Input & bersihkan", "Grade & seleksi", "Berat & pengiriman", "Laporan")
 
   /** Label tombol kanan bawah, sesuai wireframe. */
   private val labelLanjut: Int => String =

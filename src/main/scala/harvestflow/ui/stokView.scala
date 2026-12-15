@@ -56,7 +56,7 @@ object StokView:
     val p = r.pengirimanLayak
     val rincianBerat =
       if layak.isEmpty then "-"
-      else s"${layak.length} catatan grade A/B &bull; " + layak.map(l => formatKg(l.beratKg)).mkString(" + ")
+      else s"${layak.length} catatan grade "
     val muatan = if p.muatanPerTrip.isEmpty then "-" else p.muatanPerTrip.map(kelompokkanRibuan(_)).mkString(" + ") + " kg"
     kartuStat("Total berat layak jual", formatKg(r.totalLayakKg), rincianBerat) +
       kartuStat(
@@ -73,7 +73,7 @@ object StokView:
 
   def tabelPesanan(laporan: List[LaporanPesanan]): String =
     tabel(
-      List("#", "Pembeli", "Komoditas", "Dipesan", "Diambil dari batch (FIFO)", "Terpenuhi", "Trip", "Status", ""),
+      List("#", "Pembeli", "Komoditas", "Dipesan", "Diambil dari batch", "Terpenuhi", "Trip", "Status", ""),
       laporan.map { l =>
         val h = l.hasil
         val p = h.pesanan

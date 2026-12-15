@@ -36,7 +36,7 @@
     <div class="card hf-card">
       <div class="card-body">
         <div class="mb-2">
-          <h6 class="fw-semibold mb-0">Baca &amp; bersihkan data panen</h6>
+          <h6 class="fw-semibold mb-0">Input &amp; bersihkan data panen</h6>
         </div>
         <div class="row g-3">
           <div class="col-md-8">
@@ -86,7 +86,6 @@
             </div>
           </div>
           <div class="col-md-4">
-            <!-- tinggi kotak ini mengikuti kotak form di kirinya; isinya di-scroll bila banyak -->
             <div class="hf-kode-col">
               <div class="hf-panel hf-kode-box">
                 <div class="d-flex justify-content-between align-items-baseline mb-2">
@@ -99,7 +98,7 @@
           </div>
         </div>
         <div class="d-flex justify-content-between align-items-baseline mt-3 mb-1">
-          <span class="fw-semibold small">Pratinjau setelah dibersihkan &amp; diidentifikasi</span>
+          <span class="fw-semibold small">Data panen setelah dibersihkan &amp; diidentifikasi</span>
           <span id="jumlah-panen" class="hf-muted hf-xs"></span>
         </div>
         <div id="tabel-panen"></div>
@@ -108,8 +107,6 @@
   </div>
 
   <div id="langkah-3" class="hf-langkah">
-    <h3 class="hf-title">Tentukan grade, hitung nilai jual, dan pilih panen yang layak jual</h3>
-    <p class="hf-sub">Lihat alur grade A/B/C, perhitungan nilai jual, dan seleksi hasil panen yang akan dimasukkan ke langkah berikutnya.</p>
     <div class="card hf-card">
       <div class="card-body">
         <h6 class="fw-semibold">Data panen</h6>
@@ -128,8 +125,7 @@
   </div>
 
   <div id="langkah-4" class="hf-langkah">
-    <h3 class="hf-title">Hitung berat layak jual dan estimasi pengiriman</h3>
-    <p class="hf-sub">Gunakan catatan yang sudah diberi grade untuk menghitung total berat layak jual, lalu estimasi jumlah pengiriman berdasarkan kapasitas truk.</p>
+    <h3 class="hf-title mb-3">Hitung berat layak jual dan estimasi pengiriman</h3>
     <div class="card hf-card mb-3">
       <div class="card-body">
         <h6 class="fw-semibold">Perhitungan panen</h6>
@@ -144,27 +140,25 @@
             <button class="btn btn-dark btn-sm" type="submit">Hitung berat &amp; pengiriman</button>
           </form>
         </div>
-        <div class="hf-muted hf-xs mt-1 text-end">Isi kapasitas truk (kg, kosong = 500) dan biaya per trip (Rp).</div>
         <div id="kartu-estimasi" class="row g-3 mt-1"></div>
       </div>
     </div>
 
     <div class="card hf-card">
       <div class="card-body">
-        <h6 class="fw-semibold">Pesanan &amp; alokasi stok (FIFO)</h6>
-        <p class="hf-muted hf-xs">Stok layak jual dialokasikan ke pesanan mulai dari batch panen terlama.</p>
+        <h6 class="fw-semibold">Pesanan &amp; alokasi stok</h6>
         <div id="stok-komoditas" class="mb-2"></div>
         <form id="form-pesanan" class="row g-2 align-items-end" autocomplete="off">
           <div class="col-md-4">
-            <label class="hf-label" for="input-pembeli">Pembeli *</label>
+            <label class="hf-label" for="input-pembeli">Pembeli</label>
             <input id="input-pembeli" class="form-control form-control-sm" placeholder="Nama pembeli">
           </div>
           <div class="col-md-3">
-            <label class="hf-label" for="input-komoditas">Komoditas *</label>
+            <label class="hf-label" for="input-komoditas">Komoditas</label>
             <select id="input-komoditas" class="form-select form-select-sm"></select>
           </div>
           <div class="col-md-3">
-            <label class="hf-label" for="input-jumlah">Jumlah (kg) *</label>
+            <label class="hf-label" for="input-jumlah">Jumlah (kg)</label>
             <input id="input-jumlah" type="number" min="1" class="form-control form-control-sm" placeholder="500">
           </div>
           <div class="col-md-2">
@@ -181,8 +175,7 @@
 
   <!-- e. LAPORAN HASIL AKHIR -->
   <div id="langkah-5" class="hf-langkah">
-    <h3 class="hf-title">Selesai! Laporan hasil panen siap dibaca</h3>
-    <p class="hf-sub">Lihat hasil pengolahan dari pembacaan data hingga estimasi pengiriman.</p>
+    <h3 class="hf-title mb-3">Laporan hasil panen sudah siap</h3>
     <div class="card hf-card">
       <div class="card-body" id="isi-laporan"></div>
     </div>
@@ -190,7 +183,7 @@
 
   <div id="stepper" class="row g-3 mt-4"></div>
   <hr class="mt-3">
-  <div class="d-flex justify-content-end gap-2">
+  <div class="d-flex justify-content-end gap-2 mt-3">
     <button id="btn-kembali" class="btn btn-outline-dark btn-sm px-3">&larr; Kembali</button>
     <button id="btn-lanjut" class="btn btn-dark btn-sm px-3"></button>
   </div>

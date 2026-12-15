@@ -43,9 +43,6 @@ object PanenView:
           ubah(AppState.tambahKomoditas(_, k))
           kosongkan("input-kode-baru", "input-nama-komoditas")
           isi("input-kode", k.kode)   // langsung terpilih di dropdown input panen
-          setHtml("pesan-komoditas", alert(Right(
-            s"\"$kodeMentah\" dibersihkan menjadi ${k.kode}, jenis komoditas ${k.nama} ditambahkan"
-          )))
         case Left(galat) => setHtml("pesan-komoditas", alert(Left(galat)))
 
     padaAksi("hapus-panen")(b => angkaAttr(b, "data-id").foreach(id => ubah(AppState.hapusPanen(_, id))))
@@ -74,7 +71,7 @@ object PanenView:
     val tampilGrading = saringKomoditas(h.laporanPanen, s.filterKomoditas)
     isi("select-filter", s.filterKomoditas)
     isi("select-skema", s.skemaHarga)
-    setHtml("jumlah-grading", s"Menampilkan ${tampilGrading.length} dari ${h.laporanPanen.length} catatan")
+    setHtml("jumlah-grading", s"${h.laporanPanen.length} catatan")
     setHtml("tabel-grading", tabelGrading(tampilGrading))
     setHtml("ringkasan-seleksi", ringkasanSeleksi(tampilGrading, stokLayak(tampilGrading)))
 
