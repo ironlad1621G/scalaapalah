@@ -1,9 +1,8 @@
-./metals
-./project/project
-./project/target
-./target/scala-3.3.7/classes/
-./target/scala-3.3.7/update/
-./target/scala-3.3.7/zinc/
-./target/streams/
-./scala-build
-./vscode
+target/
+project/target/
+project/project/
+.metals/
+.bloop/
+.bsp/
+.vscode/
+scala-build/
